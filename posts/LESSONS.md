@@ -6,6 +6,7 @@ date | lesson | topic | slides | media_id
 - 2026-11-26 | 02 | Scroll-stopping hooks for Reels/TikTok (hook = first 1–3s: see/hear/read layers, perfume-scroll real-life example + 400 vs 4,000 views shop example, 5 hook types with everyday examples, stack all 3 layers, boring→hook rewrites, 4 mistakes, pre-post checklist) | 9 | 18287173345295290
 - 2026-11-27 | 03 | The Irresistible Offer (offer = whole deal: result + bonus + promise + reason to act now; café morning-deal real-life example + salon 6→15 bookings example, 4 parts with everyday examples, fill-in-the-blanks formula with abaya example, weak→irresistible rewrites, 4 mistakes, pre-post checklist) | 9 | 17979377345939317
 - 2026-11-28 | 04 | WhatsApp That Sells (WhatsApp Business: chat = customer halfway to buying; 5 moves start/reply/show/close/follow up; perfume-shop slow vs instant reply real-life chat mock-up + abaya store 5→12 orders from 40 chats example; set up profile, greeting, away message, quick replies, catalog; 4-part reply to "price?"; labels + follow-up map; 4 mistakes; setup checklist; workshop mention in caption) | 9 | 18102338876420347
+- 2026-11-29 | 05 | Ad Numbers: the 4 numbers that tell you if an ad works (CTR, CPC, CPA, ROAS along the customer's path; 'you are somebody's CTR' feed-tap real-life mock-up + abaya store AED 500 / 10,000 views / 200 clicks / 10 sales / AED 2,500 example used throughout; formula + calc + everyday shop-window example for each; read-the-signs table low CTR / high CPC / clicks no sales / low ROAS; 4 mistakes incl. ROAS isn't profit, break-even ROAS = 1 ÷ margin; weekly numbers checklist; no workshop mention) | 9 | 17922284355541710
 
 ## Topic backlog (pick freely, mix platforms/skills, adjust to what's trending)
 - Meta ads: Advantage+ vs manual, creative testing, lookalike audiences, campaign structure for small budgets
@@ -20,7 +21,6 @@ date | lesson | topic | slides | media_id
 - Customer personas
 - Copywriting formulas (AIDA, PAS)
 - Influencer / UGC collaborations
-- KPIs that matter (CTR, CPC, CPA, ROAS)
 - Landing page checklist
 - Instagram SEO / profile optimization
 - Repurposing one piece of content into ten
@@ -30,3 +30,5 @@ date | lesson | topic | slides | media_id
 - Testimonials and reviews: how to ask happy customers for them
 - Click-to-WhatsApp ads: paying for chats instead of clicks
 - Storytelling in posts: the before/after/bridge for small shops
+- Break-even math: how much can you spend to get one customer? (margin, CPA limit)
+- Instagram Stories that sell: polls, stickers and link stickers for small shops
