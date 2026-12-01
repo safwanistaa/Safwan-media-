@@ -8,6 +8,7 @@ date | lesson | topic | slides | media_id
 - 2026-11-28 | 04 | WhatsApp That Sells (WhatsApp Business: chat = customer halfway to buying; 5 moves start/reply/show/close/follow up; perfume-shop slow vs instant reply real-life chat mock-up + abaya store 5→12 orders from 40 chats example; set up profile, greeting, away message, quick replies, catalog; 4-part reply to "price?"; labels + follow-up map; 4 mistakes; setup checklist; workshop mention in caption) | 9 | 18102338876420347
 - 2026-11-29 | 05 | Ad Numbers: the 4 numbers that tell you if an ad works (CTR, CPC, CPA, ROAS along the customer's path; 'you are somebody's CTR' feed-tap real-life mock-up + abaya store AED 500 / 10,000 views / 200 clicks / 10 sales / AED 2,500 example used throughout; formula + calc + everyday shop-window example for each; read-the-signs table low CTR / high CPC / clicks no sales / low ROAS; 4 mistakes incl. ROAS isn't profit, break-even ROAS = 1 ÷ margin; weekly numbers checklist; no workshop mention) | 9 | 17922284355541710
 - 2026-11-30 | 06 | The PAS Formula, copywriting (Problem, Agitate, Solve; product-first vs customer-first; perfume-post 'felt like it knew you' phone mock-up + perfume shop 3 vs 20 DMs same oud oil example; 3 steps with salon examples; fill-in-the-blanks formula with restaurant office-lunch example; boring→PAS rewrites for abaya store, AC cleaning, café; 4 mistakes incl. agitating with fear/shame + claims you can't prove; pre-post checklist; no workshop mention) | 9 | 18004699812046829
+- 2026-12-01 | 07 | The Marketing Funnel, strategy (Top/Middle/Bottom = knows you / trusts you / buys; café Reel → reviews → free-cookie story real-life phone mock-up + café 10,000 reached / 600 profile visits / 90 saves / 40 visits example; what to post per stage with salon examples; what to measure per stage table; perfume-shop example week 3 Top / 2 Middle / 2 Bottom; 4 mistakes incl. judging a Top Reel by sales + leaky middle; funnel checklist; no workshop mention) | 9 | 18121772119791141
 
 ## Topic backlog (pick freely, mix platforms/skills, adjust to what's trending)
 - Meta ads: Advantage+ vs manual, creative testing, lookalike audiences, campaign structure for small budgets
@@ -18,7 +19,6 @@ date | lesson | topic | slides | media_id
 - UTM links and tracking
 - Pricing psychology
 - Google Ads search basics
-- Marketing funnel stages (TOFU/MOFU/BOFU)
 - Customer personas
 - Copywriting formulas: AIDA (PAS done in Lesson 06)
 - Influencer / UGC collaborations
@@ -35,3 +35,5 @@ date | lesson | topic | slides | media_id
 - Instagram Stories that sell: polls, stickers and link stickers for small shops
 - Headlines and first lines: 5 ways to open a post (question, number, "you", contrast, confession)
 - Proof that sells: before/after photos, numbers and screenshots without overclaiming
+- Content calendar in 30 minutes: planning a month of posts on one page
+- Lead magnets: the free thing that gets you a customer's WhatsApp or email
