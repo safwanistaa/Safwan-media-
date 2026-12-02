@@ -1,0 +1,12 @@
+# Facebook cross-posts (Safwan's rule, 2 Dec 2026)
+Everything posted on Instagram @safwanistaa (grid carousels, Marketing Class lessons, PUBLIC food Shorts) is also posted to BOTH Facebook Pages
+via Windsor.ai connector "facebook_organic": Safwan.Jourmey (1249320974935057) and Safwan: The Marketing Mentor (666474569875216).
+NOT cross-posted: Instagram Trial Reels, Instagram stories.
+Shorts -> action create_reel {video_url, description}. Carousels/lessons -> create_multi_photo_post {message, photos:[{image_url}]}.
+Facebook API limit: max 30 posts per Page per day.
+Backfill: the public Shorts posted on Instagram before 2 Dec 2026 are cross-posted 2 per Shorts run (oldest first), any public Short in shorts/LOG.csv with an ig_reel_id whose file is not yet listed below.
+
+Format: - <Dubai date> | <type: short/carousel/lesson> | <source: shorts file or posts folder> | IG <ig media id> | FB-Jourmey <post id> | FB-Mentor <post id>
+
+- 2026-12-02 | short | shorts/v07/v07_p4.mp4 | IG 18349649212262119 | FB-Jourmey 1249320974935057_122126000001452419 | FB-Mentor 666474569875216_122194855400854255
+- 2026-12-02 | carousel | posts/2026-12-02-morning-dune-audition | IG 18162726046504483 | FB-Jourmey 1249320974935057_122126001003452419 | FB-Mentor 666474569875216_122194855970854255
