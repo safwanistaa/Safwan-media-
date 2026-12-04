@@ -10,12 +10,12 @@ date | lesson | topic | slides | media_id
 - 2026-11-30 | 06 | The PAS Formula, copywriting (Problem, Agitate, Solve; product-first vs customer-first; perfume-post 'felt like it knew you' phone mock-up + perfume shop 3 vs 20 DMs same oud oil example; 3 steps with salon examples; fill-in-the-blanks formula with restaurant office-lunch example; boring→PAS rewrites for abaya store, AC cleaning, café; 4 mistakes incl. agitating with fear/shame + claims you can't prove; pre-post checklist; no workshop mention) | 9 | 18004699812046829
 - 2026-12-01 | 07 | The Marketing Funnel, strategy (Top/Middle/Bottom = knows you / trusts you / buys; café Reel → reviews → free-cookie story real-life phone mock-up + café 10,000 reached / 600 profile visits / 90 saves / 40 visits example; what to post per stage with salon examples; what to measure per stage table; perfume-shop example week 3 Top / 2 Middle / 2 Bottom; 4 mistakes incl. judging a Top Reel by sales + leaky middle; funnel checklist; no workshop mention) | 9 | 18121772119791141
 - 2026-12-03 | 08 | Get Found on Maps: Google Business Profile, local SEO (free profile = shop sign on Maps; Google's 3 local ranking factors relevance/distance/prominence; 'shawarma near me' phone mock-up where the 0.9 km shop with 320 reviews + photos + open-now beats the 0.3 km shop with nothing + salon example 2,000 Maps views / 180 direction taps / 45 calls; setup steps claim & verify, exact main category, fill every field, real photos; reviews: ask at the happy moment, one-tap WhatsApp review link, reply to all, copy-ready salon message EN+AR; 10-minute weekly café routine incl. holiday hours; 4 mistakes keyword-stuffed name / wrong hours / fake reviews / fighting reviewers; checklist; no workshop mention) | 9 | 18137270242707184
+- 2026-12-04 | 09 | Content Pillars, organic content/branding (pillars = the 3–5 topics your account is known for; roof-on-4-pillars diagram Teach/Show/Prove/Offer; home-bakery profile-grid real-life phone mock-up 'the one you keep vs the one you forget' + café 6 random → 16 planned posts a month example; 4 pillars with salon/café/abaya/perfume examples; perfume shop vs fitness coach table + 'your DMs are your Teach pillar'; week plan Mon Teach/Wed Show/Fri Prove/Sat Offer with salon example, 3:1 give-to-sell rule of thumb, 4×10 idea bank; 4 mistakes too many pillars / only selling / about you not them / same template; checklist; no workshop mention) | 9 | 18099432944148982
 
 ## Topic backlog (pick freely, mix platforms/skills, adjust to what's trending)
 - Meta ads: Advantage+ vs manual, creative testing, lookalike audiences, campaign structure for small budgets
 - SMS marketing basics + compliance
 - Email: subject lines, welcome sequence
-- Content pillars for a personal brand
 - A/B testing done right
 - UTM links and tracking
 - Pricing psychology
@@ -39,3 +39,5 @@ date | lesson | topic | slides | media_id
 - Lead magnets: the free thing that gets you a customer's WhatsApp or email
 - Replying to reviews: templates for 5-star, 3-star and 1-star reviews (calm, fix, move to private)
 - Local 'near me' content: turning your neighbourhood into Reels and posts that bring walk-ins
+- Content batching: filming a week of Reels in one afternoon
+- Instagram bio that converts: who you help, how, and one clear next step
