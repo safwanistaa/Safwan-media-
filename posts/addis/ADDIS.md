@@ -1,3 +1,9 @@
-# Addis Diaries — status log
-day | trip date | status | posted | media_id
-- 01 | 2026-11-30 | ready (posts/addis/ready/day01) | - | -
+# Addis Diaries — status log (Safwan's travel series, 1 post a day at 19:26 Dubai)
+Raw trip photos and journals are NOT kept in this public repo; finished slides are pre-built into posts/addis/ready/dayNN/.
+day | trip date | status | posted on | media_id
+- 01 | 2026-11-30 | ready | - | -
+- 02 | 2026-12-01 | ready | - | -
+- 03 | 2026-12-02 | ready | - | -
+- 04 | 2026-12-03 | ready | - | -
+- 05 | 2026-12-04 | ready | - | -
+- 06 | 2026-12-05 | waiting for photos from Safwan | - | -

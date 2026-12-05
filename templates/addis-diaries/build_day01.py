@@ -79,7 +79,7 @@ return {{}};
 
 def stamp(d, date, size=210):
     return f"""<svg width="{size}" height="{size}" viewBox="0 0 210 210" aria-hidden="true" style="transform:rotate(-12deg)">
-<circle cx="105" cy="105" r="96" fill="none" stroke="#1F6F5C" stroke-width="6"/>
+<circle cx="105" cy="105" r="96" fill="#EFE6D4" fill-opacity="0.9" stroke="#1F6F5C" stroke-width="6"/>
 <circle cx="105" cy="105" r="78" fill="none" stroke="#1F6F5C" stroke-width="2" stroke-dasharray="6 6"/>
 <text x="105" y="88" text-anchor="middle" font-family="Spline Sans Mono" font-size="20" font-weight="700" fill="#1F6F5C" letter-spacing="3">ADDIS</text>
 <text x="105" y="128" text-anchor="middle" font-family="Fraunces" font-size="44" font-weight="800" fill="#1F6F5C">DAY {d}</text>
@@ -93,7 +93,7 @@ def cover(n):
 <div style="position:absolute;left:56px;right:56px;top:66px;height:960px;overflow:hidden;background:#2A1A12">
 <img src="{DAY['cover_photo']}" style="width:100%;height:100%;object-fit:cover;object-position:{DAY['cover_pos']};display:block">
 </div>
-<div style="position:absolute;right:70px;top:880px">{stamp(DAY['num'], DAY['date'])}</div>
+<div style="position:absolute;right:76px;top:796px">{stamp(DAY['num'], DAY['date'])}</div>
 <div style="position:absolute;left:60px;right:60px;bottom:60px;display:flex;flex-direction:column;gap:12px">
 <div style="display:flex;justify-content:space-between;align-items:baseline">
 <span class="mono" style="font-size:24px;letter-spacing:.3em;font-weight:700;color:#1F6F5C">ADDIS DIARIES</span>
