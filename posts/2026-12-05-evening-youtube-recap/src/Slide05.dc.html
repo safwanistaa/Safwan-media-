@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Timeline</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;800;900&amp;family=Fragment+Mono&amp;family=Inter:wght@400;600;700&amp;family=IBM+Plex+Sans+Arabic:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+.s{width:1080px;height:1350px;box-sizing:border-box;padding:64px 72px 56px;background:#0E0E12;
+ background-image:radial-gradient(circle at 88% 6%,rgba(255,90,54,.22),transparent 38%),radial-gradient(circle at 6% 96%,rgba(124,196,255,.16),transparent 40%);
+ display:flex;flex-direction:column;font-family:'Schibsted Grotesk',Inter,sans-serif;color:#F4F1EA;position:relative;overflow:hidden}
+.top{display:flex;justify-content:space-between;align-items:center}
+.brand{display:flex;align-items:center;gap:14px;font-family:'Fragment Mono',monospace;font-size:22px;letter-spacing:.06em;color:#BDB8AE}
+.brand b{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:12px;background:#FF5A36}
+.search{display:flex;align-items:center;gap:12px;padding:12px 22px;border-radius:999px;background:#1C1C22;border:1px solid #2C2C34;font-size:22px;color:#8F8A82}
+.mono{font-family:'Fragment Mono',monospace}
+.main{flex:1;display:flex;flex-direction:column;justify-content:center;gap:28px}
+.ar{font-family:'IBM Plex Sans Arabic',sans-serif;text-align:right;direction:rtl;font-weight:600}
+.tag{align-self:flex-start;font-family:'Fragment Mono',monospace;font-size:22px;letter-spacing:.08em;padding:10px 18px;border-radius:999px;background:#FFD84D;color:#0E0E12}
+.h{font-weight:900;font-size:84px;line-height:.98;letter-spacing:-.025em;margin:0}
+.card{background:#1A1A20;border:1px solid #2C2C34;border-radius:28px;padding:34px 38px}
+.foot{display:flex;flex-direction:column;gap:18px}
+.bar{position:relative;height:8px;border-radius:8px;background:#2C2C34}
+.bar i{position:absolute;left:0;top:0;bottom:0;border-radius:8px;background:#FF5A36}
+.bar u{position:absolute;top:50%;width:26px;height:26px;margin:-13px 0 0 -13px;border-radius:50%;background:#FF5A36;box-shadow:0 0 0 6px rgba(255,90,54,.25)}
+.ctrl{display:flex;justify-content:space-between;align-items:center;font-family:'Fragment Mono',monospace;font-size:22px;color:#BDB8AE}
+.ctrl .l{display:flex;align-items:center;gap:22px}
+.next{display:flex;align-items:center;gap:12px;padding:12px 24px;border-radius:999px;background:#F4F1EA;color:#0E0E12;font-family:'Schibsted Grotesk',sans-serif;font-weight:800;font-size:24px}
+</style>
+</helmet>
+<div class="s">
+<div class="top">
+<span class="brand"><b><svg width="26" height="26" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z" fill="#F4F1EA"/></svg></b>recap'26 · @safwanistaa</span>
+<span class="search"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#8F8A82" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>watch history</span>
+</div>
+<div class="main">
+
+<span class="tag" style="background:#FF5A36;color:#F4F1EA">CARD 03 · 6 YEARS OF HISTORY</span>
+<h1 class="h" style="font-size:72px">My watch history<br>has a plot twist.</h1>
+<div style="position:relative;display:flex;flex-direction:column;gap:30px;padding-left:4px">
+<div style="position:absolute;left:18px;top:24px;bottom:24px;width:3px;background:#2C2C34"></div>
+<div style="display:flex;gap:28px;align-items:flex-start">
+<div style="display:flex;flex-direction:column;align-items:center;width:30px"><span style="width:30px;height:30px;border-radius:50%;background:#7CC4FF;margin-top:10px"></span></div>
+<div style="flex:1"><span class="mono" style="font-size:24px;color:#8F8A82">2020</span><div style="font-size:40px;font-weight:800;line-height:1.15;margin-top:4px">"learn guitar in 30 days"</div></div>
+</div>
+<div style="display:flex;gap:28px;align-items:flex-start">
+<div style="display:flex;flex-direction:column;align-items:center;width:30px"><span style="width:30px;height:30px;border-radius:50%;background:#7EE0B5;margin-top:10px"></span></div>
+<div style="flex:1"><span class="mono" style="font-size:24px;color:#8F8A82">2022</span><div style="font-size:40px;font-weight:800;line-height:1.15;margin-top:4px">"learn guitar in 7 days"</div></div>
+</div>
+<div style="display:flex;gap:28px;align-items:flex-start">
+<div style="display:flex;flex-direction:column;align-items:center;width:30px"><span style="width:30px;height:30px;border-radius:50%;background:#FFD84D;margin-top:10px"></span></div>
+<div style="flex:1"><span class="mono" style="font-size:24px;color:#8F8A82">2024</span><div style="font-size:40px;font-weight:800;line-height:1.15;margin-top:4px">"learn guitar in 24 hours"</div></div>
+</div>
+<div style="display:flex;gap:28px;align-items:flex-start">
+<div style="display:flex;flex-direction:column;align-items:center;width:30px"><span style="width:30px;height:30px;border-radius:50%;background:#FF5A36;margin-top:10px"></span></div>
+<div style="flex:1"><span class="mono" style="font-size:24px;color:#8F8A82">2026 · searched at 1:12 AM</span><div style="font-size:40px;font-weight:800;line-height:1.15;margin-top:4px">"is it too late to learn guitar?"</div></div>
+</div>
+</div>
+<div class="card" style="display:flex;justify-content:space-between;align-items:center;gap:24px;padding:26px 32px">
+<span style="font-size:32px;font-weight:800">Guitar status: <span style="color:#FF5A36">still in the box</span></span>
+<span class="ar" lang="ar" dir="rtl" style="font-size:30px;color:#E6E1D7">لسه في الكرتونة</span>
+</div>
+<div class="ar" lang="ar" dir="rtl" style="font-size:38px;line-height:1.5">6 سنين بتعلم القيتار من يوتيوب… والقيتار ما اتفتح</div>
+
+</div>
+<div class="foot">
+<div class="bar"><i style="width:71.4%"></i><u style="left:71.4%"></u></div>
+<div class="ctrl"><span class="l"><svg width="26" height="26" viewBox="0 0 24 24" fill="#F4F1EA"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg><span>05:00 / 07:00</span><span style="color:#6E6A63">5/7</span></span><span class="next">Up next <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0E0E12" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></span></div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1080,"height":1350}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>
