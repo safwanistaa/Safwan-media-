@@ -11,6 +11,7 @@ date | lesson | topic | slides | media_id
 - 2026-12-01 | 07 | The Marketing Funnel, strategy (Top/Middle/Bottom = knows you / trusts you / buys; café Reel → reviews → free-cookie story real-life phone mock-up + café 10,000 reached / 600 profile visits / 90 saves / 40 visits example; what to post per stage with salon examples; what to measure per stage table; perfume-shop example week 3 Top / 2 Middle / 2 Bottom; 4 mistakes incl. judging a Top Reel by sales + leaky middle; funnel checklist; no workshop mention) | 9 | 18121772119791141
 - 2026-12-03 | 08 | Get Found on Maps: Google Business Profile, local SEO (free profile = shop sign on Maps; Google's 3 local ranking factors relevance/distance/prominence; 'shawarma near me' phone mock-up where the 0.9 km shop with 320 reviews + photos + open-now beats the 0.3 km shop with nothing + salon example 2,000 Maps views / 180 direction taps / 45 calls; setup steps claim & verify, exact main category, fill every field, real photos; reviews: ask at the happy moment, one-tap WhatsApp review link, reply to all, copy-ready salon message EN+AR; 10-minute weekly café routine incl. holiday hours; 4 mistakes keyword-stuffed name / wrong hours / fake reviews / fighting reviewers; checklist; no workshop mention) | 9 | 18137270242707184
 - 2026-12-04 | 09 | Content Pillars, organic content/branding (pillars = the 3–5 topics your account is known for; roof-on-4-pillars diagram Teach/Show/Prove/Offer; home-bakery profile-grid real-life phone mock-up 'the one you keep vs the one you forget' + café 6 random → 16 planned posts a month example; 4 pillars with salon/café/abaya/perfume examples; perfume shop vs fitness coach table + 'your DMs are your Teach pillar'; week plan Mon Teach/Wed Show/Fri Prove/Sat Offer with salon example, 3:1 give-to-sell rule of thumb, 4×10 idea bank; 4 mistakes too many pillars / only selling / about you not them / same template; checklist; no workshop mention) | 9 | 18099432944148982
+- 2026-12-05 | 10 | Break-Even Math, analytics (break-even CPA = most you can pay for one customer = price − all costs; abaya AED 200 cost/profit bar; 'that case you bought from an ad' order-receipt real-life mock-up AED 60 → AED 23 left + perfume shop AED 1,000 / 10 sales / AED 100 CPA loses AED 20 per sale; step 1 salon profit-per-sale calc 300−60−90−10=140; step 2 target CPA ≈ half of profit with keep going / fix / pause zones; step 3 repeat customers café 12 visits × AED 8 = 96, count only tracked returns; abaya store full week budget 1,200 → 10 / 20 sales, 14 sales CPA ≈ 86, AED 480 after ads; 4 mistakes; checklist; workshop mention in caption) | 10 | 18109832699198153
 
 ## Topic backlog (pick freely, mix platforms/skills, adjust to what's trending)
 - Meta ads: Advantage+ vs manual, creative testing, lookalike audiences, campaign structure for small budgets
@@ -31,7 +32,6 @@ date | lesson | topic | slides | media_id
 - Testimonials and reviews: how to ask happy customers for them
 - Click-to-WhatsApp ads: paying for chats instead of clicks
 - Storytelling in posts: the before/after/bridge for small shops
-- Break-even math: how much can you spend to get one customer? (margin, CPA limit)
 - Instagram Stories that sell: polls, stickers and link stickers for small shops
 - Headlines and first lines: 5 ways to open a post (question, number, "you", contrast, confession)
 - Proof that sells: before/after photos, numbers and screenshots without overclaiming
@@ -41,3 +41,5 @@ date | lesson | topic | slides | media_id
 - Local 'near me' content: turning your neighbourhood into Reels and posts that bring walk-ins
 - Content batching: filming a week of Reels in one afternoon
 - Instagram bio that converts: who you help, how, and one clear next step
+- Pricing psychology: AED 99 vs 100, anchors and 'good / better / best' menus for small shops
+- Retention on WhatsApp: bringing one-time buyers back (thank-you, reminder, 'we miss you' messages)
