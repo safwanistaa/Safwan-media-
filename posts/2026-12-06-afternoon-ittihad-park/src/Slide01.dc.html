@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Park slide 1 — cover</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800;900&amp;family=Overpass+Mono:wght@600;700&amp;family=IBM+Plex+Sans+Arabic:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+.s{width:1080px;height:1350px;box-sizing:border-box;padding:64px 72px;display:flex;flex-direction:column;font-family:Overpass,Inter,sans-serif;color:#1B2A20;position:relative;overflow:hidden;
+background:#EADFC6;background-image:radial-gradient(#d9cba9 2px,transparent 2.5px),radial-gradient(#e3d5b6 1.5px,transparent 2px);background-size:38px 38px,23px 23px;background-position:0 0,11px 17px}
+.top{display:flex;justify-content:space-between;align-items:center}
+.tag{display:flex;align-items:center;gap:14px;background:#1E4D33;color:#F4EEDC;font-weight:800;font-size:22px;letter-spacing:.14em;padding:14px 22px;border-radius:10px}
+.cnt{width:84px;height:84px;border-radius:50%;background:#F2B33D;border:5px solid #1B2A20;display:flex;align-items:center;justify-content:center;font-family:'Overpass Mono',monospace;font-weight:700;font-size:26px}
+.main{flex:1;display:flex;flex-direction:column;justify-content:center;gap:30px}
+.sign{background:#1E4D33;border-radius:26px;padding:12px;box-shadow:0 14px 0 #13321F}
+.sign>.in{border:4px solid #F4EEDC;border-radius:18px;padding:40px 46px;color:#F4EEDC;display:flex;flex-direction:column;gap:18px}
+.k{font-family:'Overpass Mono',monospace;font-weight:700;font-size:22px;letter-spacing:.12em;text-transform:uppercase}
+.h{font-weight:900;line-height:1.02;letter-spacing:-.01em}
+.ar{font-family:'IBM Plex Sans Arabic',sans-serif;font-weight:600;text-align:right;line-height:1.55}
+.foot{display:flex;justify-content:space-between;align-items:center;margin-top:22px}
+.handle{font-weight:800;font-size:24px;color:#1E4D33}
+.post{display:flex;align-items:center;gap:0}
+.arrow{position:relative;background:#C2552B;color:#FFF7E8;font-weight:900;font-size:24px;letter-spacing:.12em;padding:16px 30px 16px 26px;clip-path:polygon(0 0,86% 0,100% 50%,86% 100%,0 100%);padding-right:58px}
+.card{background:#FFF9EC;border:4px solid #1B2A20;border-radius:18px;box-shadow:8px 8px 0 #1B2A20}
+</style>
+</helmet>
+<div class="s">
+<div class="top">
+<span class="tag"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#F2B33D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l6 9h-4l5 7H5l5-7H6z"></path><path d="M12 19v3"></path></svg>AL ITTIHAD PARK · PALM JUMEIRAH</span>
+<span class="cnt">1/7</span>
+</div>
+<div class="main">
+
+<div style="display:flex;gap:34px;align-items:stretch">
+ <div class="card" style="width:400px;height:520px;overflow:hidden;padding:0;position:relative;flex:none">
+  <img src="photo.jpg" style="width:100%;height:100%;object-fit:cover;object-position:50% 18%;display:block">
+  <span style="position:absolute;left:0;right:0;bottom:0;background:#F2B33D;border-top:4px solid #1B2A20;font-family:'Overpass Mono',monospace;font-weight:700;font-size:20px;letter-spacing:.1em;padding:12px 16px;text-align:center">VISITOR · ALL 25 PLANNED</span>
+ </div>
+ <div style="display:flex;flex-direction:column;justify-content:center;gap:18px">
+  <span class="k" style="color:#C2552B">Calling it now</span>
+  <span class="h" style="font-size:84px">Next weekend I'm trying all 25.</span>
+ </div>
+</div>
+<div class="sign"><div class="in">
+ <span class="h" style="font-size:44px">The park just reopened. My knees have not been informed.</span>
+ <span lang="ar" dir="rtl" class="ar" style="font-size:42px;color:#F4EEDC;">بقولها من هسي: الويكند الجاي حأجرب الـ25 حاجة كلها</span>
+ <span lang="ar" dir="rtl" class="ar" style="font-size:36px;color:#F2B33D;">الحديقة فتحت… ركبي لسه ما عندها خبر</span>
+</div></div>
+
+</div>
+<div class="foot">
+<span class="handle">@safwanistaa</span>
+<span class="arrow">NEXT TRAIL</span>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1080,"height":1350}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>
