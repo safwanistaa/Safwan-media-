@@ -13,6 +13,7 @@ date | lesson | topic | slides | media_id
 - 2026-12-04 | 09 | Content Pillars, organic content/branding (pillars = the 3–5 topics your account is known for; roof-on-4-pillars diagram Teach/Show/Prove/Offer; home-bakery profile-grid real-life phone mock-up 'the one you keep vs the one you forget' + café 6 random → 16 planned posts a month example; 4 pillars with salon/café/abaya/perfume examples; perfume shop vs fitness coach table + 'your DMs are your Teach pillar'; week plan Mon Teach/Wed Show/Fri Prove/Sat Offer with salon example, 3:1 give-to-sell rule of thumb, 4×10 idea bank; 4 mistakes too many pillars / only selling / about you not them / same template; checklist; no workshop mention) | 9 | 18099432944148982
 - 2026-12-05 | 10 | Break-Even Math, analytics (break-even CPA = most you can pay for one customer = price − all costs; abaya AED 200 cost/profit bar; 'that case you bought from an ad' order-receipt real-life mock-up AED 60 → AED 23 left + perfume shop AED 1,000 / 10 sales / AED 100 CPA loses AED 20 per sale; step 1 salon profit-per-sale calc 300−60−90−10=140; step 2 target CPA ≈ half of profit with keep going / fix / pause zones; step 3 repeat customers café 12 visits × AED 8 = 96, count only tracked returns; abaya store full week budget 1,200 → 10 / 20 sales, 14 sales CPA ≈ 86, AED 480 after ads; 4 mistakes; checklist; workshop mention in caption) | 10 | 18109832699198153
 - 2026-12-06 | 11 | Pricing Psychology, strategy (how you show a price changes how it feels; people compare, not calculate; 3 tools; café iced-latte menu board small 14 / medium 18 / large 24 'why you usually order the medium' real-life mock-up + perfume shop adds AED 120 size + AED 320 gift set: same 20 buyers AED 3,600 → 4,120; tool 1 charm prices 99 vs 100 left-digit, supermarket 9.95, salon AED 79 blow-dry vs round AED 1,500 bridal; tool 2 anchors, car-seller top model first, abaya store AED 650 embroidered shown before AED 280, never fake 'was' prices; tool 3 Good/Better/Best nail salon 60 / 110 most picked / 180; before/after perfume post 'Price? DM us' → 3 priced options + tap to order on WhatsApp; 4 mistakes DM-for-price / fake was-prices / ten sizes / weekly sales; checklist incl. still above break-even (Lesson 10); no workshop mention) | 10 | 18109100225564023
+- 2026-12-07 | 12 | Your Bio in 5 Seconds: Instagram bio that converts, organic/branding (bio = shop window answering who is this / is it for me / what next; 4 parts name+keyword, what you do for who, proof, one next step; Profile A 'Dreamer, DM for info' vs Profile B 'Noor | Abayas Dubai' + WhatsApp button real-life mock-up + abaya store 1,000 profile visits 8 → 30 chats example; keyword in name (shows in search) Lulu → Lulu | Cakes Sharjah; line 1 bridal salon Ajman rewrite; proof café Al Barsha / salon only-if-true; one clear door vs five doors; copy-ready formula + perfume shop and personal trainer rewrites; profile photo, highlights as menu, 3 pinned posts; 4 mistakes quote / no next step / no area / old info; 5-second friend test checklist; no workshop mention) | 10 | 18029180369868297
 
 ## Topic backlog (pick freely, mix platforms/skills, adjust to what's trending)
 - Meta ads: Advantage+ vs manual, creative testing, lookalike audiences, campaign structure for small budgets
@@ -20,7 +21,6 @@ date | lesson | topic | slides | media_id
 - Email: subject lines, welcome sequence
 - A/B testing done right
 - UTM links and tracking
-- Pricing psychology
 - Google Ads search basics
 - Customer personas
 - Copywriting formulas: AIDA (PAS done in Lesson 06)
@@ -41,7 +41,8 @@ date | lesson | topic | slides | media_id
 - Replying to reviews: templates for 5-star, 3-star and 1-star reviews (calm, fix, move to private)
 - Local 'near me' content: turning your neighbourhood into Reels and posts that bring walk-ins
 - Content batching: filming a week of Reels in one afternoon
-- Instagram bio that converts: who you help, how, and one clear next step
 - Retention on WhatsApp: bringing one-time buyers back (thank-you, reminder, 'we miss you' messages)
 - Free-delivery thresholds: 'free delivery over AED 150' to raise the average order
 - Limited-time offers without fake urgency: real deadlines, real stock, and why countdowns lose trust
+- Instagram Highlights as a sales menu: Prices, Reviews, How to order, FAQ covers and order
+- The 'DM me' keyword trick: one word in a post that starts a sales chat (and how to reply fast)
