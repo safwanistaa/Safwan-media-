@@ -2,7 +2,7 @@
 Raw trip photos and journals are NOT kept in this public repo; finished slides are pre-built into posts/addis/ready/dayNN/.
 day | trip date | status | posted on | media_id
 - 01 | 2026-11-30 | posted | 2026-12-06 | 18129931789681565
-- 02 | 2026-12-01 | ready | - | -
+- 02 | 2026-12-01 | posted | 2026-12-07 | 17879928693588187
 - 03 | 2026-12-02 | ready | - | -
 - 04 | 2026-12-03 | ready | - | -
 - 05 | 2026-12-04 | ready | - | -
