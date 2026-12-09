@@ -23,4 +23,7 @@ leaves the series a week or more behind. Safwan said not to catch up: 1 post a d
 - Photos of strangers: only if their face is not recognisable; crop (e.g. the coffee-pour photo → jebena + cup only).
 - Only use files listed for that day in posts/addis/BRIEFS.md; skip anything marked x- / DO NOT USE.
 - English Gen Z-light; Arabic in Sudanese dialect; use his real quotes from the brief where possible. No medical claims.
+- ETHIOPIA FUN FACT (Safwan, 9 Dec 2026): every post carries one verified fun or unusual fact about Ethiopia, on its own slide
+  (fact_card() in posts/addis/ready/day06/src/build_days06-10.py) placed before the word/last slide, and one line in the caption.
+  Used so far: D06 calendar is 2019, D07 13 months, D08 Ethiopian clock, D09 Addis altitude/'new flower', D10 Genna on 7 Jan. Don't repeat one.
 - 7–9 slides. Every JPEG checked visually before publishing (no clipped text, Arabic in IBM Plex Sans Arabic RTL, Ethiopic renders, faces visible).
