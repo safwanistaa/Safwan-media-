@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>SailGP tryout 7 — Poll</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@700;800&amp;family=JetBrains+Mono:wght@500;700&amp;family=Inter:wght@400;500;600;700&amp;family=IBM+Plex+Sans+Arabic:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+.f{width:1080px;height:1350px;box-sizing:border-box;padding:72px 84px 64px;position:relative;overflow:hidden;
+background:radial-gradient(ellipse at 85% 0%,#123A5E 0%,#06182B 55%),#06182B;color:#F3F7FA;font-family:Inter,sans-serif;display:flex;flex-direction:column}
+.chart{position:absolute;inset:0;opacity:.16;pointer-events:none}
+.top{position:relative;display:flex;justify-content:space-between;align-items:center;padding-bottom:22px;border-bottom:2px solid rgba(62,230,200,.35)}
+.live{display:flex;align-items:center;gap:14px;font-family:'Saira Condensed';font-weight:700;font-size:30px;letter-spacing:.14em}
+.dot{width:16px;height:16px;border-radius:50%;background:#FF4B3E;box-shadow:0 0 0 6px rgba(255,75,62,.25)}
+.leg{font-family:'JetBrains Mono';font-weight:600;font-size:24px;color:#3EE6C8;letter-spacing:.06em}
+.main{position:relative;flex:1;display:flex;flex-direction:column;justify-content:center;gap:26px}
+.bot{position:relative;display:flex;justify-content:space-between;align-items:center;padding-top:22px;border-top:1px solid rgba(143,166,188,.3)}
+.handle{font-size:24px;font-weight:600;color:#8FA6BC}
+.next{display:flex;align-items:center;gap:10px;background:#3EE6C8;color:#06182B;font-family:'Saira Condensed';font-weight:800;font-size:28px;letter-spacing:.08em;padding:10px 24px 10px 28px;border-radius:999px}
+.kick{font-family:'Saira Condensed';font-weight:700;font-size:30px;letter-spacing:.16em;color:#FFC93C}
+.h{font-family:'Saira Condensed';font-weight:800;font-size:96px;line-height:.95;text-transform:uppercase;margin:0}
+.ar{font-family:'IBM Plex Sans Arabic';font-weight:600;text-align:right;direction:rtl;line-height:1.55}
+.card{background:rgba(11,37,64,.92);border:2px solid rgba(62,230,200,.4);border-radius:22px;padding:30px 36px}
+.mono{font-family:'JetBrains Mono';font-weight:600}
+.flags{display:flex;gap:6px}
+.flags span{width:26px;height:18px;display:block}
+</style>
+</helmet>
+<div class="f">
+<svg class="chart" width="1080" height="1350" viewBox="0 0 1080 1350" fill="none" stroke="#3EE6C8" stroke-width="2">
+<path d="M-20 980 C200 900 380 1060 600 980 S980 900 1100 960"/><path d="M-20 1040 C220 960 400 1120 620 1040 S990 960 1100 1020"/>
+<path d="M-20 1100 C240 1020 420 1180 640 1100 S1000 1020 1100 1080"/><path d="M-20 1160 C260 1080 440 1240 660 1160 S1010 1080 1100 1140"/>
+<circle cx="930" cy="260" r="120"/><circle cx="930" cy="260" r="190" stroke-dasharray="6 10"/><path d="M930 40 V480 M710 260 H1150"/>
+</svg>
+<div class="top"><span class="live"><span class="dot"></span>FINISH · COMMENT YOUR PICK</span><span class="leg">LEG 07/07</span></div>
+<div class="main">
+
+<span class="kick">FINAL LEG · YOU DECIDE</span>
+<h2 class="h" style="font-size:84px">Where do I really fit on the boat?</h2>
+<div style="display:flex;flex-direction:column;gap:16px"><div class="card" style="display:flex;align-items:center;gap:26px;padding:22px 30px"><span style="width:64px;height:64px;border-radius:14px;background:#3EE6C8;color:#06182B;display:flex;align-items:center;justify-content:center;font-family:'Saira Condensed';font-weight:800;font-size:44px">A</span>
+<span style="font-size:40px;font-weight:600">Grinder (arm day, every day)</span></div><div class="card" style="display:flex;align-items:center;gap:26px;padding:22px 30px"><span style="width:64px;height:64px;border-radius:14px;background:#3EE6C8;color:#06182B;display:flex;align-items:center;justify-content:center;font-family:'Saira Condensed';font-weight:800;font-size:44px">B</span>
+<span style="font-size:40px;font-weight:600">Dock cheerleader</span></div><div class="card" style="display:flex;align-items:center;gap:26px;padding:22px 30px"><span style="width:64px;height:64px;border-radius:14px;background:#3EE6C8;color:#06182B;display:flex;align-items:center;justify-content:center;font-family:'Saira Condensed';font-weight:800;font-size:44px">C</span>
+<span style="font-size:40px;font-weight:600">Snack logistics</span></div><div class="card" style="display:flex;align-items:center;gap:26px;padding:22px 30px"><span style="width:64px;height:64px;border-radius:14px;background:#3EE6C8;color:#06182B;display:flex;align-items:center;justify-content:center;font-family:'Saira Condensed';font-weight:800;font-size:44px">D</span>
+<span style="font-size:40px;font-weight:600">Filming it all for my story</span></div></div>
+<p class="ar" lang="ar" dir="rtl" style="font-size:40px;margin:0">ياتو وظيفة بتشبهني؟ علّق A ولا B ولا C ولا D</p>
+<span class="mono" style="font-size:22px;color:#FFC93C">First race: Hong Kong, 23–24 Jan 2027. Go UAE.</span>
+
+</div>
+<div class="bot"><span class="handle">@safwanistaa</span><span class="mono" style="font-size:24px;color:#FFC93C">FINISH LINE</span></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1080,"height":1350}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>
