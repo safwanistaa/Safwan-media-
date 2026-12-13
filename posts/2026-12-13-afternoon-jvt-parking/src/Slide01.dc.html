@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Cover</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Courier+Prime:wght@400;700&amp;family=Caveat:wght@700&amp;family=Inter:wght@400;500;600;700;800&amp;family=IBM+Plex+Sans+Arabic:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+.board{width:1080px;height:1350px;box-sizing:border-box;padding:56px 64px;position:relative;overflow:hidden;display:flex;flex-direction:column;
+ background:#B9895A;background-image:radial-gradient(rgba(70,40,15,.22) 1.6px,transparent 1.8px),radial-gradient(rgba(255,230,190,.18) 1.4px,transparent 1.6px),radial-gradient(circle at 30% 20%,#C99A68 0,#B4834F 60%,#A97847 100%);
+ background-size:13px 13px,19px 19px,100% 100%;background-position:0 0,6px 9px,0 0;font-family:Inter,sans-serif;color:#1D1B18;
+ box-shadow:inset 0 0 0 22px #6E4A2B,inset 0 0 0 26px #4E321C,inset 0 0 60px 30px rgba(60,30,10,.35)}
+.top{display:flex;justify-content:space-between;align-items:center;margin:10px 6px 30px}
+.label{background:#F4EFE3;padding:12px 22px;font-family:'Courier Prime',monospace;font-weight:700;font-size:24px;letter-spacing:.12em;transform:rotate(-1.2deg);box-shadow:0 6px 12px rgba(0,0,0,.25)}
+.count{background:#FFD23F;padding:10px 20px;font-family:'Bebas Neue',sans-serif;font-size:34px;letter-spacing:.06em;transform:rotate(1.5deg);box-shadow:0 6px 12px rgba(0,0,0,.25)}
+.main{flex:1;position:relative;display:flex;flex-direction:column;justify-content:center;gap:30px}
+.paper{background:#FBF8F1;padding:44px 48px;position:relative;box-shadow:0 14px 26px rgba(40,20,5,.35),0 2px 0 rgba(0,0,0,.08)}
+.pin{position:absolute;top:-14px;left:50%;width:34px;height:34px;margin-left:-17px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#FF8A7A 0,#E23B2E 45%,#9E1C14 100%);box-shadow:3px 6px 6px rgba(0,0,0,.35);z-index:3}
+.pin.b{background:radial-gradient(circle at 35% 30%,#8FB8FF 0,#2F6BEA 45%,#163C93 100%)}
+.pin.g{background:radial-gradient(circle at 35% 30%,#9BF0A8 0,#25A845 45%,#11612A 100%)}
+.tape{position:absolute;width:150px;height:42px;background:rgba(245,238,210,.75);box-shadow:0 2px 4px rgba(0,0,0,.12);z-index:3}
+.sticky{background:#FFE45C;padding:26px 30px;font-family:Caveat,cursive;font-weight:700;font-size:44px;line-height:1.1;box-shadow:0 12px 20px rgba(40,20,5,.35);position:relative}
+.sticky.pink{background:#FF9FC2}.sticky.green{background:#A8F0B5}.sticky.blue{background:#9FD8FF}
+.bebas{font-family:'Bebas Neue',sans-serif;font-weight:400;letter-spacing:.01em}
+.mono{font-family:'Courier Prime',monospace}
+.ar{font-family:'IBM Plex Sans Arabic',sans-serif;text-align:right}
+.foot{display:flex;justify-content:space-between;align-items:center;margin:30px 6px 4px}
+.handle{background:#1D1B18;color:#FBF8F1;padding:10px 20px;font-weight:700;font-size:24px;transform:rotate(-1deg)}
+.swipe{display:flex;align-items:center;gap:12px;background:#E23B2E;color:#fff;padding:12px 24px;font-family:'Bebas Neue',sans-serif;font-size:34px;letter-spacing:.05em;transform:rotate(1deg);box-shadow:0 6px 12px rgba(0,0,0,.25)}
+.stamp{font-family:'Bebas Neue',sans-serif;color:#D2261C;border:6px solid #D2261C;padding:6px 18px;font-size:56px;letter-spacing:.05em;display:inline-block;opacity:.9}
+</style>
+</helmet>
+<div class="board">
+<div class="top"><span class="label">JVT COMMUNITY BOARD</span><span class="count">NOTICE 01/07</span></div>
+<div class="main">
+
+<div style="display:flex;gap:34px;align-items:flex-start">
+ <div class="paper" style="width:430px;padding:22px 22px 40px;transform:rotate(-3deg);flex:none">
+  <span class="tape" style="top:-18px;left:140px;transform:rotate(4deg)"></span>
+  <div style="width:386px;height:400px;overflow:hidden;background:#ddd"><img src="photo.jpg" alt="" style="width:100%;height:100%;object-fit:cover;object-position:50% 22%"></div>
+  <div style="font-family:Caveat,cursive;font-weight:700;font-size:40px;text-align:center;margin-top:16px">me, checking where to park</div>
+ </div>
+ <div style="display:flex;flex-direction:column;gap:26px;padding-top:30px">
+  <div class="sticky" style="transform:rotate(3deg);width:360px">heads up: paid parking from TUESDAY</div>
+  <div class="paper" style="padding:26px 30px;transform:rotate(-1deg);width:330px"><div class="pin b"></div>
+   <div class="mono" style="font-size:24px;font-weight:700;letter-spacing:.1em;color:#6B6257">STATUS</div>
+   <div class="bebas" style="font-size:64px;line-height:1;color:#D2261C;margin-top:6px">GUEST CAR</div>
+  </div>
+ </div>
+</div>
+<div class="paper" style="transform:rotate(.6deg);padding:34px 46px 28px"><div class="pin"></div>
+ <div class="bebas" style="font-size:100px;line-height:.92">JVT parking goes paid Tuesday.</div>
+ <div style="font-size:40px;font-weight:700;margin-top:14px">Calling it now: I'm still gonna be circling fr</div>
+ <div class="ar" lang="ar" dir="rtl" style="font-size:40px;font-weight:700;line-height:1.45;margin-top:10px">من التلاتاء الباركنق في JVT حيبقى بالقروش… وأنا متأكد حألف برضو</div>
+</div>
+
+</div>
+<div class="foot"><span class="handle">@safwanistaa</span><span class="swipe">Next notice <svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></span></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1080,"height":1350}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>
