@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Bag scan 1 — cover</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800&amp;family=Space+Mono:wght@400;700&amp;family=Silkscreen&amp;family=Bungee&amp;family=IBM+Plex+Sans+Arabic:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+.wrap{width:1080px;height:1350px;box-sizing:border-box;padding:40px 40px 30px;background:radial-gradient(circle at 50% 0%,#1C283B 0%,#080C14 70%);font-family:'DM Sans',sans-serif;color:#E8F1FF;display:flex;flex-direction:column;gap:22px}
+.screen{flex:1;position:relative;overflow:hidden;border:4px solid #2E3A4F;border-radius:30px;background-color:#040912;background-image:repeating-linear-gradient(0deg,rgba(255,255,255,.028) 0 2px,transparent 2px 6px),linear-gradient(rgba(56,225,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(56,225,255,.07) 1px,transparent 1px);background-size:auto,60px 60px,60px 60px;box-shadow:inset 0 0 140px rgba(56,225,255,.14),0 0 0 10px #151D2B;padding:34px 44px;display:flex;flex-direction:column;box-sizing:border-box}
+.top{display:flex;justify-content:space-between;align-items:center;padding-bottom:20px;border-bottom:2px dashed rgba(56,225,255,.35)}
+.brand{font-family:'Silkscreen',monospace;font-size:24px;color:#38E1FF;letter-spacing:.06em;display:flex;align-items:center;gap:12px}
+.dot{width:14px;height:14px;border-radius:50%;background:#FF3B4E;box-shadow:0 0 14px #FF3B4E}
+.ctr{font-family:'Space Mono',monospace;font-weight:700;font-size:22px;color:#FFB23F;border:2px solid #FFB23F;padding:6px 14px;letter-spacing:.08em}
+.body{flex:1;display:flex;flex-direction:column;justify-content:center;gap:26px}
+.kick{font-family:'Space Mono',monospace;font-weight:700;font-size:24px;letter-spacing:.12em;color:#38E1FF}
+.h1{font-weight:800;font-size:66px;line-height:1.05;letter-spacing:-.01em}
+.h2{font-weight:800;font-size:52px;line-height:1.08}
+.ar{font-family:'IBM Plex Sans Arabic',sans-serif;font-weight:600;direction:rtl;text-align:right;line-height:1.55}
+.pred{display:inline-block;font-family:'Space Mono',monospace;font-weight:700;font-size:18px;letter-spacing:.1em;background:#FFD23F;color:#1A1400;padding:5px 12px}
+.mono{font-family:'Space Mono',monospace}
+.alert{border:3px solid #FF3B4E;background:rgba(255,59,78,.1);padding:18px 24px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+.alert b{font-family:'Bungee',sans-serif;font-weight:400;color:#FF5A6A;font-size:34px;letter-spacing:.02em}
+.foot{display:flex;justify-content:space-between;align-items:center;padding:0 10px}
+.handle{font-family:'Space Mono',monospace;font-weight:700;font-size:22px;color:#9FB0C8}
+.next{display:flex;align-items:center;gap:10px;background:#38E1FF;color:#04121C;font-weight:800;font-size:24px;padding:12px 24px;border-radius:999px}
+.end{font-family:'Silkscreen',monospace;font-size:22px;color:#3CE07A;letter-spacing:.06em}
+.lbl{font-family:'Space Mono',monospace;font-size:20px;color:#9FB0C8;letter-spacing:.08em}
+.card{background:#EAF2F8;color:#0A1422;border-radius:6px;padding:30px 34px;box-shadow:8px 8px 0 #38E1FF}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:14px 0;border-bottom:2px dashed #9DB0C4}
+.row:last-child{border-bottom:none}
+.tag{font-family:'Space Mono',monospace;font-weight:700;font-size:17px;padding:4px 10px;letter-spacing:.08em}
+</style>
+</helmet>
+<div class="wrap">
+<div class="screen">
+<div class="top"><span class="brand"><span class="dot"></span>BAG SCAN · DECEMBER RUSH</span><span class="ctr">BAG 01/07</span></div>
+
+<div class="body" style="gap:30px">
+<div style="display:flex;gap:36px;align-items:stretch">
+<div style="position:relative;width:400px;height:480px;flex:none;border:3px solid #38E1FF;box-shadow:0 0 30px rgba(56,225,255,.35)">
+<img src="photo.jpg" alt="" style="width:100%;height:100%;object-fit:cover;object-position:50% 12%;display:block">
+<div style="position:absolute;left:0;right:0;bottom:0;background:rgba(4,9,18,.82);padding:10px 14px" class="mono"><span style="font-size:17px;color:#3CE07A;font-weight:700">FACE MATCH ✓</span></div>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;justify-content:space-between;gap:14px" class="mono">
+<div><div class="lbl">PASSENGER</div><div style="font-size:34px;font-weight:700">SAFWAN</div></div>
+<div><div class="lbl">BAG PACKED BY</div><div style="font-size:34px;font-weight:700;color:#FF9A3C">MOM</div></div>
+<div><div class="lbl">CONTENTS</div><div style="font-size:28px;font-weight:700">"just a few things"</div></div>
+<div><div class="lbl">STATUS</div><div style="font-size:28px;font-weight:700;color:#FF5A6A">PULLED ASIDE</div><div style="margin-top:8px"><span class="pred">PREDICTED</span></div></div>
+</div>
+</div>
+<div class="h1">Emirates expects 3.7M+ trips through Dubai this December.<br><span style="color:#FFD23F">Calling it now: my bag is the one they open.</span></div>
+<div class="ar" style="font-size:40px">المطار حيكون زحمة شديد الشهر ده… وأنا متأكد إنو شنطتي دي حتتفتح، عشان أمي هي الجهزتها</div>
+</div>
+
+</div>
+<div class="foot"><span class="handle">@safwanistaa</span><span class="next">Next bag <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#04121C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></span></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1080,"height":1350}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>
