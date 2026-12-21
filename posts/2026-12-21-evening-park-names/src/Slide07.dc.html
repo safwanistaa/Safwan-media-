@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Poll</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+.s{width:1080px;height:1350px;box-sizing:border-box;padding:70px 80px 64px;background-color:#F3EFE6;
+background-image:linear-gradient(rgba(22,22,22,.055) 2px,transparent 2px),linear-gradient(90deg,rgba(22,22,22,.055) 2px,transparent 2px);
+background-size:60px 60px;display:flex;flex-direction:column;font-family:Inter,sans-serif;color:#161616;position:relative;overflow:hidden}
+.top{display:flex;justify-content:space-between;align-items:center;padding-bottom:22px;border-bottom:4px solid #161616}
+.brand{display:flex;align-items:center;gap:14px;font-family:'JetBrains Mono',monospace;font-weight:700;font-size:21px;letter-spacing:.08em}
+.cnt{font-family:'JetBrains Mono',monospace;font-weight:800;font-size:22px;letter-spacing:.1em;background:#161616;color:#C9B8E8;padding:10px 18px;border-radius:6px}
+.mid{flex:1;display:flex;flex-direction:column;justify-content:center;gap:26px}
+.bot{display:flex;justify-content:space-between;align-items:center;padding-top:22px;border-top:2px solid #161616}
+.handle{font-family:'JetBrains Mono',monospace;font-weight:700;font-size:22px}
+.next{display:flex;align-items:center;gap:12px;background:#2F6B3F;color:#fff;font-weight:700;font-size:23px;padding:13px 24px;border-radius:40px}
+.h{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;letter-spacing:-.02em;line-height:.98}
+.ar{font-family:'IBM Plex Sans Arabic',sans-serif;font-weight:600;text-align:right;direction:rtl;line-height:1.5}
+.mono{font-family:'JetBrains Mono',monospace;font-weight:700;letter-spacing:.08em}
+.card{background:#fff;border:4px solid #161616;box-shadow:12px 12px 0 #2F6B3F;border-radius:18px}
+.tag{display:inline-block;font-family:'JetBrains Mono',monospace;font-weight:800;font-size:18px;letter-spacing:.1em;padding:6px 12px;border-radius:6px}
+.sticky{background:#FFE36E;padding:22px 28px;box-shadow:6px 8px 0 rgba(0,0,0,.18);font-family:Kalam,cursive;font-weight:700}
+</style>
+</helmet>
+<div class="s">
+<div class="top"><span class="brand"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#2F6B3F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19c0-9 6-14 15-14 0 9-5 15-14 15"/><path d="M5 19l8-8"/></svg> NAMING STUDIO · PROJECT: 7 PARKS</span><span class="cnt">PITCH 07/07</span></div>
+<div class="mid">
+<div class="h" style="font-size:72px">Your vote. Which name wins?</div>
+<div class="ar" style="font-size:40px">صوّت هسي… ياتو اسم أحسن؟</div>
+<div class="card" style="display:flex;align-items:center;gap:24px;padding:12px 24px;box-shadow:8px 8px 0 #2F6B3F"><span class="h" style="width:62px;height:62px;border-radius:12px;background:#C9B8E8;border:3px solid #161616;display:flex;align-items:center;justify-content:center;font-size:44px">A</span><span class="h" style="font-size:42px">Karak Break Park</span></div><div class="card" style="display:flex;align-items:center;gap:24px;padding:12px 24px;box-shadow:8px 8px 0 #2F6B3F"><span class="h" style="width:62px;height:62px;border-radius:12px;background:#C9B8E8;border:3px solid #161616;display:flex;align-items:center;justify-content:center;font-size:44px">B</span><span class="h" style="font-size:42px">Five More Minutes Park</span></div><div class="card" style="display:flex;align-items:center;gap:24px;padding:12px 24px;box-shadow:8px 8px 0 #2F6B3F"><span class="h" style="width:62px;height:62px;border-radius:12px;background:#C9B8E8;border:3px solid #161616;display:flex;align-items:center;justify-content:center;font-size:44px">C</span><span class="h" style="font-size:42px">Mom Is Calling Park</span></div><div class="card" style="display:flex;align-items:center;gap:24px;padding:12px 24px;box-shadow:8px 8px 0 #2F6B3F"><span class="h" style="width:62px;height:62px;border-radius:12px;background:#C9B8E8;border:3px solid #161616;display:flex;align-items:center;justify-content:center;font-size:44px">D</span><span class="h" style="font-size:42px">The Cousins' Picnic Park</span></div>
+<div class="sticky" style="transform:rotate(1.5deg);align-self:flex-start;max-width:900px">
+ <div style="font-size:34px;line-height:1.2">Or pitch a better one in the comments. And fr, go touch grass this week.</div>
+ <div class="ar" style="font-family:'IBM Plex Sans Arabic',sans-serif;font-size:29px;margin-top:6px">ولا اقترح اسم أحسن في الكومنتات… واطلع اتمشّى الأسبوع دا</div>
+</div>
+</div>
+<div class="bot"><span class="handle">@safwanistaa</span><span class="mono" style="font-size:21px;color:#2F6B3F">END OF PITCH · GO TOUCH GRASS</span></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1080,"height":1350}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>
