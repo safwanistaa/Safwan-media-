@@ -1,12 +1,14 @@
 """Make ONE 1080x1920 Instagram story that recaps the grid posts of one or more days.
 
-Usage: python3 -I tools/make_recap_story.py <YYYY-MM-DD> posts/<folder1> [posts/<folder2> ...] [--from YYYY-MM-DD] [--variant N]
+Usage: python3 -I tools/make_recap_story.py <YYYY-MM-DD> posts/<folder1> [posts/<folder2> ...] [--from YYYY-MM-DD] [--variant N] [--workshop TODAY]
   <YYYY-MM-DD> = the (last) day the posts went up (shown on the story).
   --from DATE  = first day of a multi-day recap (every-other-day recap: --from <day before yesterday>).
   folders      = the grid-post folders (each with slide01.jpg), in posting order. 1-12 folders.
 Writes posts/recaps/<YYYY-MM-DD>-story.jpg (last day) and prints the path.
 The pill + EN + Sudanese-Arabic wording rotates by the number of recap stories already in
 posts/STORIES.md (pass --variant N to force one).
+--workshop TODAY = add the slim live-workshop banner near the bottom (Safwan's rule: every second
+  recap, only up to 2027-01-16; TODAY = the Dubai date the story goes up, shows "TODAY" on 16 Jan).
 Needs fonts: Inter, IBM Plex Sans Arabic (in ~/.fonts).
 """
 import sys
@@ -38,6 +40,10 @@ if "--variant" in args:
 start = None
 if "--from" in args:
     i = args.index("--from"); start = dt.date.fromisoformat(args[i + 1]); del args[i:i + 2]
+workshop = None
+if "--workshop" in args:
+    i = args.index("--workshop"); workshop = dt.date.fromisoformat(args[i + 1]); del args[i:i + 2]
+    assert workshop <= dt.date(2027, 1, 16), "workshop banner only until 16 Jan 2027"
 day = dt.date.fromisoformat(args[0])
 folders = [Path(f).resolve() for f in args[1:]]
 assert 1 <= len(folders) <= 12, "give 1-12 post folders"
@@ -80,10 +86,20 @@ bg = (folders[0] / "slide01.jpg").as_uri()
 grid_w = cols * w + (cols - 1) * gap
 tag_fs = 22 if w >= 400 else (20 if w >= 300 else 15)
 
+banner = ""
+wrap_bottom = 0
+if workshop:
+    is_today = workshop == dt.date(2027, 1, 16)
+    when_en = "TODAY · 8 PM UAE" if is_today else "Sat 16 Jan · 8 PM UAE"
+    when_ar = "اليوم" if is_today else "السبت 16 يناير"
+    banner = (f'<div class="ws"><div class="ws-en"><b>LIVE WORKSHOP</b> · {when_en} · USD 15 · safwanomer.com/workshop</div>'
+              f'<div class="ws-ar" lang="ar" dir="rtl">ورشة مدخل إلى عالم التسويق · {when_ar}</div></div>')
+    wrap_bottom = 440
+
 html = f"""<!doctype html><html><head><meta charset="utf-8"><style>
 html,body{{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0E0E10}}
 .bg{{position:absolute;inset:-60px;background:url('{bg}') center/cover;filter:blur(46px) brightness(0.38)}}
-.wrap{{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:{38 if n <= 6 else 30}px;font-family:Inter,sans-serif;color:#fff}}
+.wrap{{position:absolute;top:0;left:0;right:0;bottom:{wrap_bottom}px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:{38 if n <= 6 else 30}px;font-family:Inter,sans-serif;color:#fff}}
 .pill{{font-weight:800;font-size:32px;letter-spacing:0.14em;padding:16px 34px;border-radius:999px;background:#fff;color:#111}}
 .meta{{font-weight:700;font-size:28px;letter-spacing:0.18em;opacity:.8;margin-top:-14px}}
 .grid{{width:{grid_w}px;display:flex;flex-wrap:wrap;justify-content:center;gap:{gap}px}}
@@ -93,6 +109,10 @@ html,body{{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0E0E1
 .en{{font-weight:700;font-size:44px;text-align:center;padding:0 60px}}
 .ar{{font-family:'IBM Plex Sans Arabic',sans-serif;font-weight:700;font-size:42px;line-height:1.4;margin-top:-18px}}
 .handle{{font-weight:600;font-size:30px;opacity:.85}}
+.ws{{position:absolute;left:48px;right:48px;bottom:250px;background:#0B0B0D;border:2px solid rgba(255,255,255,.22);border-radius:22px;padding:20px 26px;text-align:center;color:#fff;box-shadow:0 18px 50px rgba(0,0,0,.6)}}
+.ws-en{{font-family:Inter,sans-serif;font-weight:600;font-size:22px;letter-spacing:0.01em;white-space:nowrap}}
+.ws-en b{{font-weight:800;color:#FFD84D}}
+.ws-ar{{font-family:'IBM Plex Sans Arabic';font-weight:700;font-size:32px;line-height:1.45;margin-top:6px}}
 </style></head><body><div class="bg"></div><div class="wrap">
 <div class="pill">{pill}</div>
 <div class="meta">{date_label} · {count_label}</div>
@@ -100,7 +120,7 @@ html,body{{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0E0E1
 <div class="en">{en}</div>
 <div class="ar" lang="ar" dir="rtl">{ar}</div>
 <div class="handle">@safwanistaa</div>
-</div></body></html>"""
+</div>{banner}</body></html>"""
 
 out_dir = repo / "posts" / "recaps"
 out_dir.mkdir(parents=True, exist_ok=True)
@@ -116,4 +136,4 @@ with sync_playwright() as p:
     pg.screenshot(path=str(out), type="jpeg", quality=92)
     b.close()
 tmp.unlink()
-print(out, f"(variant {vi % len(V)}: {pill}; {n} posts; {date_label})")
+print(out, f"(variant {vi % len(V)}: {pill}; {n} posts; {date_label}; workshop banner: {bool(workshop)})")
