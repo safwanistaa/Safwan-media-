@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Trial slide 2</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+.sl{width:1080px;height:1350px;box-sizing:border-box;padding:64px 72px 56px;position:relative;overflow:hidden;
+ background:repeating-linear-gradient(90deg,rgba(0,0,0,.22) 0 3px,rgba(255,255,255,.03) 3px 5px,transparent 5px 216px),
+ linear-gradient(180deg,#4A2E1C 0%,#3A2315 55%,#24150C 100%);
+ display:flex;flex-direction:column;font-family:'Public Sans',sans-serif;color:#1F2A52}
+.sl:after{content:'';position:absolute;left:0;right:0;bottom:0;height:120px;background:linear-gradient(180deg,rgba(0,0,0,0),rgba(0,0,0,.35));pointer-events:none}
+.hd{display:flex;justify-content:space-between;align-items:center;padding-bottom:22px;border-bottom:2px solid rgba(243,233,210,.35);position:relative;z-index:2}
+.hdl{display:flex;align-items:center;gap:16px;font-family:'Courier Prime',monospace;font-weight:700;font-size:23px;letter-spacing:.08em;color:#F3E9D2}
+.dock{font-family:'Courier Prime',monospace;font-weight:700;font-size:22px;letter-spacing:.06em;background:#E3C78E;color:#2B1A10;padding:8px 18px 8px 30px;position:relative;border-radius:4px 10px 10px 4px}
+.dock:before{content:'';position:absolute;left:10px;top:50%;width:10px;height:10px;margin-top:-5px;border-radius:50%;background:#3A2315}
+.main{flex:1;display:flex;flex-direction:column;justify-content:center;gap:26px;position:relative;z-index:2}
+.ft{display:flex;justify-content:space-between;align-items:center;padding-top:22px;border-top:1px solid rgba(243,233,210,.25);position:relative;z-index:2}
+.h{font-family:'Courier Prime',monospace;font-weight:700;font-size:22px;color:#F3E9D2;letter-spacing:.04em}
+.nx{display:flex;align-items:center;gap:10px;background:#F3E9D2;color:#2B1A10;font-weight:800;font-size:23px;padding:12px 24px;border-radius:999px}
+.pad{background:repeating-linear-gradient(180deg,transparent 0 51px,rgba(60,110,190,.28) 51px 53px),#FBF0B8;
+ background-position:0 30px;border-radius:6px;box-shadow:0 18px 40px rgba(0,0,0,.45);position:relative;padding:40px 48px 40px 96px}
+.pad:before{content:'';position:absolute;left:70px;top:0;bottom:0;width:3px;background:rgba(200,40,50,.55)}
+.paper{background:#FBF8F0;border-radius:6px;box-shadow:0 18px 40px rgba(0,0,0,.45);padding:40px 48px;position:relative}
+.ser{font-family:'Libre Baskerville',serif;font-weight:700}
+.cr{font-family:'Courier Prime',monospace}
+.ar{font-family:'IBM Plex Sans Arabic',sans-serif;font-weight:600;text-align:right;direction:rtl;line-height:1.55}
+.stamp{display:inline-block;font-family:'Public Sans',sans-serif;font-weight:900;color:#B8232B;border:6px solid #B8232B;border-radius:10px;padding:6px 20px;letter-spacing:.08em;transform:rotate(-8deg);opacity:.92;background:rgba(255,255,255,.08)}
+.kick{font-family:'Courier Prime',monospace;font-weight:700;font-size:24px;letter-spacing:.12em;color:#B8232B}
+</style>
+</helmet>
+<div class="sl">
+<div class="hd"><span class="hdl"><svg aria-hidden="true" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#F3E9D2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18"/><path d="M7 21h10"/><path d="M4 7h16"/><path d="M12 5l0 2"/><path d="M6 7l-3 7a3 3 0 0 0 6 0z"/><path d="M18 7l-3 7a3 3 0 0 0 6 0z"/></svg>COURT OF 2026 · CASE NO. 2026-365</span><span class="dock">DOCKET 02/07</span></div>
+<div class="main">
+
+<div class="ser" style="font-size:66px;color:#F3E9D2">The charges</div>
+<div class="pad" style="padding-top:22px;padding-bottom:70px">
+<div style="display:flex;gap:22px;align-items:flex-start;padding:16px 0;border-bottom:2px dashed rgba(31,42,82,.25)">
+<span class="cr" style="flex:none;font-weight:700;font-size:24px;background:#1F2A52;color:#FBF0B8;padding:4px 12px;border-radius:4px;margin-top:6px">COUNT 1</span>
+<div style="flex:1"><div style="font-size:33px;font-weight:700;line-height:1.25">Posted 3 days in a row, then vanished for 3 weeks.</div><div lang="ar" dir="rtl" class="ar" style="font-size:29px;color:#3A4470;margin-top:4px">ينزّل ٣ أيام ورا بعض، وبعدين يختفي ٣ أسابيع</div></div></div>
+<div style="display:flex;gap:22px;align-items:flex-start;padding:16px 0;border-bottom:2px dashed rgba(31,42,82,.25)">
+<span class="cr" style="flex:none;font-weight:700;font-size:24px;background:#1F2A52;color:#FBF0B8;padding:4px 12px;border-radius:4px;margin-top:6px">COUNT 2</span>
+<div style="flex:1"><div style="font-size:33px;font-weight:700;line-height:1.25">Every hook started with "Hi guys, so today…"</div><div lang="ar" dir="rtl" class="ar" style="font-size:29px;color:#3A4470;margin-top:4px">كل هوك بادي بـ «هاي قايز، الليلة حنتكلم عن…»</div></div></div>
+<div style="display:flex;gap:22px;align-items:flex-start;padding:16px 0;border-bottom:2px dashed rgba(31,42,82,.25)">
+<span class="cr" style="flex:none;font-weight:700;font-size:24px;background:#1F2A52;color:#FBF0B8;padding:4px 12px;border-radius:4px;margin-top:6px">COUNT 3</span>
+<div style="flex:1"><div style="font-size:33px;font-weight:700;line-height:1.25">Left comments with no reply for 9 days.</div><div lang="ar" dir="rtl" class="ar" style="font-size:29px;color:#3A4470;margin-top:4px">خلّى الكومنتات ٩ أيام من غير رد</div></div></div>
+<div style="display:flex;gap:22px;align-items:flex-start;padding:16px 0;border-bottom:2px dashed rgba(31,42,82,.25)">
+<span class="cr" style="flex:none;font-weight:700;font-size:24px;background:#1F2A52;color:#FBF0B8;padding:4px 12px;border-radius:4px;margin-top:6px">COUNT 4</span>
+<div style="flex:1"><div style="font-size:33px;font-weight:700;line-height:1.25">Posted at 3 AM "because the algorithm likes it".</div><div lang="ar" dir="rtl" class="ar" style="font-size:29px;color:#3A4470;margin-top:4px">نزّل الساعة ٣ الصباح عشان «الخوارزمية بتحب كدا»</div></div></div>
+<div style="position:absolute;right:30px;bottom:-30px"><span class="stamp" style="font-size:30px;background:#FBF0B8">PLEA: NOT GUILTY (obviously)</span></div>
+</div>
+
+</div>
+<div class="ft"><span class="h">@safwanistaa</span><span class="nx">Next exhibit <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2B1A10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></span></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1080,"height":1350}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>
