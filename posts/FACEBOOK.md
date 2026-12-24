@@ -1,4 +1,5 @@
 # Facebook cross-posts (Safwan's rule, 2 Dec 2026)
+24 Dec 2026: Facebook split (Safwan): food Shorts → Safwan.Jourmey only; lessons and offers → Safwan: The Marketing Mentor only.
 Everything posted on Instagram @safwanistaa (grid carousels, Marketing Class lessons, PUBLIC food Shorts) is also posted to BOTH Facebook Pages
 via Windsor.ai connector "facebook_organic": Safwan.Jourmey (1249320974935057) and Safwan: The Marketing Mentor (666474569875216).
 NOT cross-posted: Instagram Trial Reels, Instagram stories.
@@ -96,3 +97,4 @@ Format: - <Dubai date> | <type: short/carousel/lesson> | <source: shorts file or
 - 2026-12-23 | short | shorts/v29/v29_p6.mp4 | IG 18111717358984752 | FB-Jourmey 1249320974935057_122129543883452419 | FB-Mentor 666474569875216_122196921962854255
 - 2026-12-23 | short | shorts/v31/v31_p1.mp4 | IG 18144760126708999 | FB-Jourmey 1249320974935057_122129582463452419 | FB-Mentor 666474569875216_122196942980854255
 - 2026-12-23 | short | shorts/v31/v31_p2.mp4 | IG 18141308035727948 | FB-Jourmey 1249320974935057_122129615931452419 | FB-Mentor 666474569875216_122196963248854255
+- 2026-12-24 | short | shorts/v31/v31_p3.mp4 | IG 18122476105824918 | FB-Jourmey 1249320974935057_122129689467452419 | FB-Mentor skipped (split 24 Dec)
