@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Event privacy slide 5</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+.s{width:1080px;height:1350px;box-sizing:border-box;padding:56px 72px 60px;position:relative;overflow:hidden;
+ background:radial-gradient(900px 700px at 100% 0%,rgba(61,220,151,.16),transparent 60%),radial-gradient(800px 700px at 0% 100%,rgba(255,122,89,.16),transparent 60%),#0F1424;
+ font-family:Onest,Inter,sans-serif;color:#F2F4FA;display:flex;flex-direction:column}
+.mono{font-family:'Geist Mono',monospace}
+.ar{font-family:'IBM Plex Sans Arabic',sans-serif;direction:rtl;text-align:right}
+.status{display:flex;justify-content:space-between;align-items:center;font-size:24px;font-weight:600;color:#C9CFE0}
+.nav{display:flex;justify-content:space-between;align-items:center;margin-top:30px;padding-bottom:26px;border-bottom:1px solid #262E48}
+.back{display:flex;align-items:center;gap:8px;font-size:28px;font-weight:600;color:#3DDC97}
+.ttl{font-size:28px;font-weight:700;letter-spacing:.02em}
+.pill{font-family:'Geist Mono',monospace;font-size:22px;font-weight:600;color:#0F1424;background:#3DDC97;padding:8px 18px;border-radius:999px}
+.main{flex:1;display:flex;flex-direction:column;justify-content:center;gap:26px}
+.foot{display:flex;justify-content:space-between;align-items:center;padding-top:24px;border-top:1px solid #262E48;font-size:24px;font-weight:600;color:#8D95AD}
+.swipe{display:flex;align-items:center;gap:12px;color:#3DDC97;font-weight:700}
+.card{background:#1A2138;border:1px solid #2A3352;border-radius:36px;padding:34px 40px}
+.label{font-family:'Geist Mono',monospace;font-size:22px;font-weight:600;letter-spacing:.14em;color:#8D95AD;text-transform:uppercase}
+.h1{font-size:76px;font-weight:800;line-height:1.02;letter-spacing:-.02em}
+.h2{font-size:58px;font-weight:800;line-height:1.05;letter-spacing:-.015em}
+.arh{font-size:42px;font-weight:600;line-height:1.5;color:#C9CFE0}
+.row{display:flex;align-items:center;gap:24px;padding:20px 0;border-bottom:1px solid #2A3352}
+.row:last-child{border-bottom:none}
+.tog{flex:none;width:96px;height:56px;border-radius:999px;position:relative}
+.tog i{position:absolute;top:5px;width:46px;height:46px;border-radius:50%;background:#fff}
+.on{background:#3DDC97}.on i{right:5px}.off{background:#3A4260}.off i{left:5px}
+.sticky{background:#FFC24B;color:#1B1606;border-radius:14px;padding:20px 26px;font-size:26px;font-weight:700;transform:rotate(-1.5deg);align-self:flex-start}
+.tag{font-family:'Geist Mono',monospace;font-size:20px;font-weight:700;letter-spacing:.12em;padding:6px 14px;border-radius:10px}
+</style>
+</helmet>
+<div class="s">
+<div class="status"><span class="mono">21:41</span><span style="display:flex;gap:14px;align-items:center"><svg width="34" height="22" viewBox="0 0 34 22"><rect x="0" y="14" width="6" height="8" rx="1.5" fill="#C9CFE0"/><rect x="9" y="10" width="6" height="12" rx="1.5" fill="#C9CFE0"/><rect x="18" y="5" width="6" height="17" rx="1.5" fill="#C9CFE0"/><rect x="27" y="0" width="6" height="22" rx="1.5" fill="#C9CFE0"/></svg><svg width="48" height="24" viewBox="0 0 48 24"><rect x="1" y="1" width="40" height="22" rx="6" fill="none" stroke="#C9CFE0" stroke-width="2"/><rect x="4" y="4" width="22" height="16" rx="3" fill="#3DDC97"/><rect x="43" y="8" width="4" height="8" rx="1.5" fill="#C9CFE0"/></svg></span></div>
+<div class="nav"><span class="back"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#3DDC97" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"></path></svg>Settings</span><span class="ttl">AI Settings</span><span class="pill">05/07</span></div>
+<div class="main">
+<span class="label">AI & edits · updated</span>
+<span class="h2">My AI settings, after the update</span>
+<div class="card" style="padding:10px 40px"><div class="row"><div style="flex:1;display:flex;flex-direction:column;gap:4px"><span style="font-size:31px;font-weight:600;line-height:1.2">Add 400 AI guests so it looks fancy</span><span class="ar" lang="ar" dir="rtl" style="font-size:28px;font-weight:500;color:#AEB5CA">أضيف ٤٠٠ ضيف بالـAI</span></div><div class="tog off"><i></i></div></div><div class="row"><div style="flex:1;display:flex;flex-direction:column;gap:4px"><span style="font-size:31px;font-weight:600;line-height:1.2">Make the buffet look 3x bigger</span><span class="ar" lang="ar" dir="rtl" style="font-size:28px;font-weight:500;color:#AEB5CA">أكبّر البوفيه ٣ مرات</span></div><div class="tog off"><i></i></div></div><div class="row"><div style="flex:1;display:flex;flex-direction:column;gap:4px"><span style="font-size:31px;font-weight:600;line-height:1.2">AI-swap my cousin who blinked</span><span class="ar" lang="ar" dir="rtl" style="font-size:28px;font-weight:500;color:#AEB5CA">أغيّر وش ولد خالتي الغمّض</span></div><div class="tog off"><i></i></div></div><div class="row"><div style="flex:1;display:flex;flex-direction:column;gap:4px"><span style="font-size:31px;font-weight:600;line-height:1.2">Say it when I edit with AI</span><span class="ar" lang="ar" dir="rtl" style="font-size:28px;font-weight:500;color:#AEB5CA">أقول لو عدّلت بالـAI</span></div><div class="tog on"><i></i></div></div><div class="row"><div style="flex:1;display:flex;flex-direction:column;gap:4px"><span style="font-size:31px;font-weight:600;line-height:1.2">Post the real event, plastic chairs and all</span><span class="ar" lang="ar" dir="rtl" style="font-size:28px;font-weight:500;color:#AEB5CA">أنزّل الحقيقة، حتى الكراسي البلاستيك</span></div><div class="tog on"><i></i></div></div></div>
+<span class="ar arh" lang="ar" dir="rtl" style="font-size:36px">العرس يظهر زي ما هو، صاح؟</span>
+</div>
+<div class="foot"><span>@safwanistaa</span><span class="swipe">Swipe <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#3DDC97" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></span></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1080,"height":1350}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>
