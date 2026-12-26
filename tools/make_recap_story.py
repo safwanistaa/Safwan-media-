@@ -1,6 +1,6 @@
 """Make ONE 1080x1920 Instagram story that recaps the grid posts of one or more days.
 
-Usage: python3 -I tools/make_recap_story.py <YYYY-MM-DD> posts/<folder1> [posts/<folder2> ...] [--from YYYY-MM-DD] [--variant N] [--workshop TODAY]
+Usage: python3 -I tools/make_recap_story.py <YYYY-MM-DD> posts/<folder1> [posts/<folder2> ...] [--from YYYY-MM-DD] [--variant N] [--workshop TODAY] [--weekly]
   <YYYY-MM-DD> = the (last) day the posts went up (shown on the story).
   --from DATE  = first day of a multi-day recap (every-other-day recap: --from <day before yesterday>).
   folders      = the grid-post folders (each with slide01.jpg), in posting order. 1-12 folders.
@@ -9,6 +9,7 @@ The pill + EN + Sudanese-Arabic wording rotates by the number of recap stories a
 posts/STORIES.md (pass --variant N to force one).
 --workshop TODAY = add the slim live-workshop banner near the bottom (Safwan's rule: every second
   recap, only up to 2027-01-16; TODAY = the Dubai date the story goes up, shows "TODAY" on 16 Jan).
+--weekly     = weekly-recap wording ("THIS WEEK ON MY PAGE", «الأسبوع ده في صفحتي»; Safwan's 23 Dec rule).
 Needs fonts: Inter, IBM Plex Sans Arabic (in ~/.fonts).
 """
 import sys
@@ -22,6 +23,11 @@ RANGE_VARIANTS = [  # multi-day recap: (pill, English line, Sudanese Arabic line
     ("2-DAY RECAP", "Which one was your favourite?", "ياتو واحد عجبك أكتر؟"),
     ("CATCH UP", "Swipe through them on my page", "أدخل الصفحة وقلّب فيهم"),
     ("THE LAST 48 HOURS", "Tell me which one is so you", "قول لي ياتو واحد دا إنت"),
+]
+WEEK_VARIANTS = [  # weekly recap: (pill, English line, Sudanese Arabic line)
+    ("THIS WEEK ON MY PAGE", "Missed one? They're all on my grid", "الأسبوع ده في صفحتي، فاتك واحد؟ أمشي البروفايل"),
+    ("THIS WEEK ON MY PAGE", "Catch up on this week's posts", "الأسبوع ده في صفحتي، بوستاته كلها هناك"),
+    ("THIS WEEK ON MY PAGE", "Which one was your favourite?", "الأسبوع ده في صفحتي، ياتو واحد عجبك أكتر؟"),
 ]
 VARIANTS = [  # (pill, English line, Sudanese Arabic line)
     ("YESTERDAY ON MY PAGE", "Missed one? They're all on my grid", "فاتك واحد؟ أمشي البروفايل وشوفهم كلهم"),
@@ -40,6 +46,9 @@ if "--variant" in args:
 start = None
 if "--from" in args:
     i = args.index("--from"); start = dt.date.fromisoformat(args[i + 1]); del args[i:i + 2]
+weekly = "--weekly" in args
+if weekly:
+    args.remove("--weekly")
 workshop = None
 if "--workshop" in args:
     i = args.index("--workshop"); workshop = dt.date.fromisoformat(args[i + 1]); del args[i:i + 2]
@@ -55,7 +64,7 @@ for f in folders:
 if vi is None:
     log = repo / "posts" / "STORIES.md"
     vi = log.read_text(encoding="utf-8").count("| recap |") if log.exists() else 0
-V = RANGE_VARIANTS if start else VARIANTS
+V = WEEK_VARIANTS if weekly else (RANGE_VARIANTS if start else VARIANTS)
 pill, en, ar = V[vi % len(V)]
 
 n = len(folders)
