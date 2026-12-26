@@ -108,3 +108,4 @@ Format: - <Dubai date> | <type: short/carousel/lesson> | <source: shorts file or
 - 2026-12-26 | short | shorts/v33/v33_p3.mp4 | IG 17939438325423912 | FB-Jourmey 1249320974935057_122130027489452419 | FB-Mentor skipped (split 24 Dec)
 - 2026-12-26 | lesson | Lesson 31 | IG 18111128306648653 | FB-Mentor 666474569875216_122197233542854255 | FB-Jourmey skipped (split 24 Dec)
 - 2026-12-26 | short | shorts/v33/v33_p4.mp4 | IG 18365699176175129 | FB-Jourmey 1249320974935057_122130067713452419 | FB-Mentor skipped (split 24 Dec)
+- 2026-12-26 | short | shorts/v33/v33_p5.mp4 | IG 18669429823054563 | FB-Jourmey 1249320974935057_122130107745452419 | FB-Mentor skipped (split 24 Dec)
