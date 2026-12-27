@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Queue 5 - cousin</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;800;900&amp;family=Azeret+Mono:wght@500;700;800&amp;family=IBM+Plex+Sans+Arabic:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="width:1080px;height:1350px;box-sizing:border-box;padding:64px 76px 60px;background-color:#DCEBE4;background-image:linear-gradient(rgba(22,33,29,.06) 2px,transparent 2px),linear-gradient(90deg,rgba(22,33,29,.06) 2px,transparent 2px);background-size:90px 90px;display:flex;flex-direction:column;font-family:'Schibsted Grotesk',sans-serif;color:#16211D;position:relative;overflow:hidden">
+<div style="position:absolute;left:0;top:0;right:0;height:16px;background:repeating-linear-gradient(90deg,#E4432D 0 60px,#16211D 60px 120px)"></div>
+<div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px">
+<span style="display:flex;align-items:center;gap:14px;font-family:'Azeret Mono',monospace;font-variant-ligatures:none;font-weight:700;font-size:21px;letter-spacing:.12em"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#16211D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v3a2 2 0 0 0 0 4v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-3a2 2 0 0 0 0-4z"/><path d="M14 5v14" stroke-dasharray="2 2.5"/></svg> DUBAI 5,000,000 · QUEUE SYSTEM</span>
+<span style="font-family:'Azeret Mono',monospace;font-variant-ligatures:none;font-weight:800;font-size:22px;letter-spacing:.1em;background:#16211D;color:#DCEBE4;padding:10px 18px;border-radius:8px">TICKET 05/07</span>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:30px;padding:30px 0">
+
+<div style="font-weight:900;font-size:64px;line-height:1.02;letter-spacing:-.03em">Calling it now: the big moment</div>
+<div style="background:#16211D;border-radius:28px;padding:34px 44px;box-shadow:inset 0 0 0 8px #24332D"><div style="display:flex;justify-content:space-between;font-family:'Azeret Mono',monospace;font-variant-ligatures:none;font-weight:700;font-size:22px;letter-spacing:.14em;color:#8FB3A5"><span>NOW SERVING</span><span style="color:#E4432D">● LIVE</span></div><div style="font-family:'Azeret Mono',monospace;font-variant-ligatures:none;font-weight:800;font-size:150px;line-height:1.05;color:#FF5A3D;text-shadow:0 0 24px rgba(255,90,61,.55);margin-top:10px;letter-spacing:-.02em">4,999,999</div><div style="font-family:'Azeret Mono',monospace;font-variant-ligatures:none;font-weight:500;font-size:22px;color:#BFD6CC;margin-top:6px">counter 7 · please proceed</div></div>
+<div style="position:relative;filter:drop-shadow(0 18px 0 rgba(22,33,29,.13));"><div style="background:#FFFEF8;clip-path:polygon(0.000% 0px,2.778% 14px,5.556% 0px,8.333% 14px,11.111% 0px,13.889% 14px,16.667% 0px,19.444% 14px,22.222% 0px,25.000% 14px,27.778% 0px,30.556% 14px,33.333% 0px,36.111% 14px,38.889% 0px,41.667% 14px,44.444% 0px,47.222% 14px,50.000% 0px,52.778% 14px,55.556% 0px,58.333% 14px,61.111% 0px,63.889% 14px,66.667% 0px,69.444% 14px,72.222% 0px,75.000% 14px,77.778% 0px,80.556% 14px,83.333% 0px,86.111% 14px,88.889% 0px,91.667% 14px,94.444% 0px,97.222% 14px,100.000% 0px,100.000% 100%,97.222% calc(100% - 14px),94.444% 100%,91.667% calc(100% - 14px),88.889% 100%,86.111% calc(100% - 14px),83.333% 100%,80.556% calc(100% - 14px),77.778% 100%,75.000% calc(100% - 14px),72.222% 100%,69.444% calc(100% - 14px),66.667% 100%,63.889% calc(100% - 14px),61.111% 100%,58.333% calc(100% - 14px),55.556% 100%,52.778% calc(100% - 14px),50.000% 100%,47.222% calc(100% - 14px),44.444% 100%,41.667% calc(100% - 14px),38.889% 100%,36.111% calc(100% - 14px),33.333% 100%,30.556% calc(100% - 14px),27.778% 100%,25.000% calc(100% - 14px),22.222% 100%,19.444% calc(100% - 14px),16.667% 100%,13.889% calc(100% - 14px),11.111% 100%,8.333% calc(100% - 14px),5.556% 100%,2.778% calc(100% - 14px),0.000% 100%);padding:44px 48px;">
+<div style="display:flex;gap:26px;align-items:center">
+  <div style="width:120px;height:120px;border-radius:50%;background:#E4432D;display:flex;align-items:center;justify-content:center;flex-shrink:0">
+    <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 16l20-6-2-3-5 1.5L8 4 6 5l4 5-5 1.5L3 10l-1 1z"/><path d="M3 20h18"/></svg>
+  </div>
+  <div style="flex:1">
+    <div style="font-weight:800;font-size:36px;line-height:1.2">My cousin will land at DXB. One second before me.</div>
+    <div style="font-family:'Azeret Mono',monospace;font-variant-ligatures:none;font-weight:600;font-size:22px;color:#E4432D;margin-top:10px">he'll take 5,000,000. I'll get 5,000,001.</div>
+  </div>
+</div></div></div>
+<div lang="ar" dir="rtl" style="font-family:'IBM Plex Sans Arabic',sans-serif;font-weight:600;font-size:38px;line-height:1.55;text-align:right;color:#16211D;">متوقع: ولد عمي حينزل المطار قبلي بثانية ويشيل الرقم. وأنا حأكون 5&nbsp;مليون وواحد</div>
+
+</div>
+<div style="display:flex;justify-content:space-between;align-items:center;border-top:3px dashed rgba(22,33,29,.35);padding-top:26px">
+<span style="font-weight:700;font-size:24px">@safwanistaa</span>
+<span style="display:flex;align-items:center;gap:12px;background:#E4432D;color:#fff;font-weight:800;font-size:26px;padding:14px 26px;border-radius:999px">Take next ticket <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></span>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1080,"height":1350}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>
