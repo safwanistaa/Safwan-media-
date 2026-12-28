@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Shoppable slide 01</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+.s{width:1080px;height:1350px;box-sizing:border-box;padding:60px 68px 56px;background:#1E2FD9;background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.045) 0 2px,transparent 2px 26px),radial-gradient(circle at 100% 0%,rgba(255,122,26,.35),transparent 38%),radial-gradient(circle at 0% 100%,rgba(59,227,160,.22),transparent 42%);display:flex;flex-direction:column;font-family:'Hanken Grotesk',sans-serif;color:#fff;position:relative;overflow:hidden}
+.top{display:flex;justify-content:space-between;align-items:center}
+.brand{display:flex;align-items:center;gap:12px;font-family:'Sometype Mono',monospace;font-size:22px;font-weight:500;color:#DCE0FF;letter-spacing:.05em}
+.clip{font-family:'Sometype Mono',monospace;font-size:21px;font-weight:700;color:#1E2FD9;background:#fff;padding:9px 18px;border-radius:10px;letter-spacing:.06em;display:flex;align-items:center;gap:10px}
+.clip i{width:12px;height:12px;border-radius:50%;background:#FF7A1A;display:block}
+.mid{flex:1;display:flex;flex-direction:column;justify-content:center;gap:24px}
+.foot{display:flex;justify-content:space-between;align-items:center;padding-top:20px}
+.handle{font-family:'Sometype Mono',monospace;font-size:22px;color:#DCE0FF}
+.next{display:flex;align-items:center;gap:12px;font-size:24px;font-weight:800;color:#111;background:#FF7A1A;padding:14px 28px;border-radius:999px}
+.h{font-family:'Bowlby One',sans-serif;font-size:66px;line-height:1.04;letter-spacing:-.005em;text-transform:uppercase}
+.h2{font-family:'Bowlby One',sans-serif;font-size:50px;line-height:1.08;text-transform:uppercase}
+.p{font-size:31px;line-height:1.35;color:#fff;font-weight:500}
+.ar{font-family:'IBM Plex Sans Arabic',sans-serif;font-weight:600;direction:rtl;text-align:right;line-height:1.6;color:#E6E9FF}
+.or{color:#FF9A4D}.mint{color:#3BE3A0}
+.player{background:#0E0F14;border-radius:28px;overflow:hidden;box-shadow:0 18px 0 rgba(0,0,0,.25)}
+.bar{display:flex;align-items:center;gap:18px;padding:16px 24px;font-family:'Sometype Mono',monospace;font-size:19px;color:#B9BBC9}
+.track{flex:1;height:8px;border-radius:8px;background:#2B2D38;position:relative}
+.track b{position:absolute;left:0;top:0;bottom:0;border-radius:8px;background:#FF7A1A}
+.track b:after{content:'';position:absolute;right:-9px;top:-6px;width:20px;height:20px;border-radius:50%;background:#FF7A1A}
+.tag{position:absolute;display:flex;align-items:center;gap:12px;background:#fff;color:#111;border-radius:16px;padding:12px 18px 12px 12px;box-shadow:0 8px 20px rgba(0,0,0,.3);font-weight:700;font-size:22px}
+.tag .ic{width:40px;height:40px;border-radius:10px;background:#FF7A1A;display:flex;align-items:center;justify-content:center;flex:none}
+.tag small{display:block;font-family:'Sometype Mono',monospace;font-size:17px;font-weight:500;color:#555}
+.card{background:#fff;color:#111;border-radius:26px;padding:30px 36px}
+.card .ar{color:#2A2D3E}
+.lbl{font-family:'Sometype Mono',monospace;font-size:19px;letter-spacing:.14em;color:#1E2FD9;text-transform:uppercase;font-weight:700}
+.chip{display:inline-block;font-family:'Sometype Mono',monospace;font-size:18px;font-weight:700;padding:6px 12px;border-radius:8px;letter-spacing:.06em;white-space:nowrap}
+.c-ok{background:#D7FBEA;color:#0B7A4E}
+.c-bad{background:#FFE1D6;color:#C2410C}
+.c-blue{background:#E3E6FF;color:#1E2FD9}
+.c-pred{background:#FF7A1A;color:#111}
+.row{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:15px 0;border-bottom:2px dashed #DADCE8;font-size:27px;font-weight:600}
+.row:last-child{border-bottom:none}
+.sticky{background:#FFE45C;color:#1A1A1A;padding:18px 26px;border-radius:4px;transform:rotate(-2deg);box-shadow:0 10px 22px rgba(0,0,0,.3);font-size:26px;font-weight:700;font-style:italic;align-self:flex-start}
+</style>
+</helmet>
+<div class="s">
+<div class="top"><span class="brand"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="5" fill="#FF7A1A"/><path d="M10 8.5v7l6-3.5z" fill="#111"/></svg>SHOPPABLE · MY LIFE EDITION</span><span class="clip"><i></i>CLIP 01/07</span></div>
+<div class="mid">
+
+<div class="player" style="position:relative">
+ <div style="height:560px;position:relative">
+  <img src="photo.jpg" style="width:100%;height:100%;object-fit:cover;object-position:50% 22%">
+  <span class="chip c-pred" style="position:absolute;left:22px;top:22px">● LIVE · BREAKING-ISH</span>
+  <div class="tag" style="right:26px;top:300px"><span class="ic"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l-1 12H7z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg></span><span>This guy<small>AED 0 · unpaid since 2015</small></span></div>
+ </div>
+ <div class="bar"><span>0:23</span><span class="track"><b style="width:18%"></b></span><span>12:00</span></div>
+</div>
+<span class="h">YouTube now pays UAE &amp; Saudi creators for <span class="or">noon</span> sales.</span>
+<span class="p" style="font-size:33px">Me, the family's unpaid product expert since 2015: <b class="mint">wait… I could've been getting paid??</b></span>
+<span class="ar" style="font-size:38px">يوتيوب بقى بيدّي صناع المحتوى في الإمارات والسعودية عمولة من مبيعات نون… وأنا بسوّق لأهلي ببلاش من ٢٠١٥</span>
+</div>
+<div class="foot"><span class="handle">@safwanistaa</span><span class="next">Next clip <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></span></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1080,"height":1350}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>
