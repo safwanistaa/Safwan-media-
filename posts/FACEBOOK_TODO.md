@@ -12,3 +12,26 @@ Doritos inside a sandwich: genius or too much?
 P.S. off-menu: I also run a live marketing workshop «مدخل إلى عالم التسويق» Sat 16 Jan, 4 PM GMT (8 PM UAE), USD 15 → safwanomer.com/workshop
 #safwanistaa #foodreview #تجربة_أكل #KFC
 ```
+
+## [ ] 2026-12-29 19:43 | Safwan: The Marketing Mentor | carousel | Workshop: 3 things you'll leave with (audience, offer, content that sells)
+https://raw.githubusercontent.com/safwanistaa/Safwan-media-/3262e633e5a4d8bd177a1ca5b2c53101d64d913e/posts/2026-12-29-workshop-3-things/slide01.jpg
+https://raw.githubusercontent.com/safwanistaa/Safwan-media-/3262e633e5a4d8bd177a1ca5b2c53101d64d913e/posts/2026-12-29-workshop-3-things/slide02.jpg
+https://raw.githubusercontent.com/safwanistaa/Safwan-media-/3262e633e5a4d8bd177a1ca5b2c53101d64d913e/posts/2026-12-29-workshop-3-things/slide03.jpg
+https://raw.githubusercontent.com/safwanistaa/Safwan-media-/3262e633e5a4d8bd177a1ca5b2c53101d64d913e/posts/2026-12-29-workshop-3-things/slide04.jpg
+https://raw.githubusercontent.com/safwanistaa/Safwan-media-/3262e633e5a4d8bd177a1ca5b2c53101d64d913e/posts/2026-12-29-workshop-3-things/slide05.jpg
+
+```
+3 things you'll leave my live workshop with: a clear audience, a clear offer, and content that sells.
+
+Who are you really selling to?
+Why should they buy it from you?
+What do you post so they do?
+
+قبل ما تبيع، اعرف إنت بتبيع لمنو. الباقي بنتكلم فيهو لايف.
+
+Live workshop «مدخل إلى عالم التسويق» / Introduction to the World of Marketing, Sat 16 Jan 2027, 4 PM GMT (8 PM UAE), USD 15. Book: safwanomer.com/workshop
+
+Which one is hardest for you right now: audience, offer or content?
+
+#safwanistaa #MarketingWorkshop #DigitalMarketing #SmallBusiness #تسويق
+```

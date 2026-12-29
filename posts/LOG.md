@@ -152,3 +152,4 @@ One line per published post: date | slot | topic | format | media_id
 - 2026-12-29 | morning | UAE cold spell, unpacking my jacket as winter packs up — no workshop mention | 7-slide carousel, brown clothing hang-tag style, photo: 05-jacket-olive.jpg | 18513032137103497 (posted by Fatuma)
 - 2026-12-29 | lesson | Marketing Class Lesson 34: Free-Delivery Threshold | 10-slide carousel, Marketing Class series style, EN + Sudanese AR, photo: 02-arms-crossed.jpg | 18012902879787108
 - 2026-12-29 | lesson | Second 'Lesson 34' posted by Fatuma 16:39: the 3 posts to pin on your profile | carousel | 18114098948304389 (posted by Fatuma)
+- 2026-12-29 | workshop | 3 things you'll leave with (audience, offer, content that sells) | 5-slide carousel, Marketing Class look, EN + Sudanese AR, photo: 06-podcast-mic.jpg | 17943272505126082
