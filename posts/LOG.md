@@ -150,3 +150,4 @@ One line per published post: date | slot | topic | format | media_id
 - 2026-12-28 | lesson | Marketing Class Lesson 33: Content Review | 10-slide carousel, Marketing Class series style, EN + Sudanese AR, photo: 02-arms-crossed.jpg | IG unconfirmed (API failed; handed to Fatuma 29 Dec)
 - 2026-12-28 | evening | YouTube Shopping x noon for UAE + Saudi creators, unpaid family salesman — workshop mention | 7-slide carousel, electric-blue shoppable-video style | IG unconfirmed (API failed; handed to Fatuma 29 Dec)
 - 2026-12-29 | morning | UAE cold spell, unpacking my jacket as winter packs up — no workshop mention | 7-slide carousel, brown clothing hang-tag style, photo: 05-jacket-olive.jpg | IG unconfirmed (API failed; handed to Fatuma 29 Dec)
+- 2026-12-29 | lesson | Marketing Class Lesson 34: Free-Delivery Threshold | 10-slide carousel, Marketing Class series style, EN + Sudanese AR, photo: 02-arms-crossed.jpg | 18012902879787108
