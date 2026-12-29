@@ -35,3 +35,13 @@ Which one is hardest for you right now: audience, offer or content?
 
 #safwanistaa #MarketingWorkshop #DigitalMarketing #SmallBusiness #تسويق
 ```
+
+## [ ] 2026-12-29 23:07 | Safwan.Jourmey | reel | shorts/v35/v35_p4.mp4
+https://raw.githubusercontent.com/safwanistaa/Safwan-media-/main/shorts/v35/v35_p4.mp4
+
+```
+Rock N Rolls round 4: one bite in and the hands start talking… then a whole burger shows up no cap 🍔
+ياخ الأكل ده ما بخلص… لسه في برقر تاني قاعد مستني
+Would you tap out here or keep going?
+#safwanistaa #foodreview #تجربة_أكل #RockNRolls
+```
