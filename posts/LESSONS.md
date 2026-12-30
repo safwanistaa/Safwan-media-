@@ -37,11 +37,11 @@ date | lesson | topic | slides | media_id
 - 2026-12-28 | 33 | Content Review, analytics (check saves, shares and DMs on your last 30 posts once a month; repeat / fix / drop piles; perfume shop example); workshop mention | 10 slides | IG 18113942723254011 (posted by Fatuma 28 Dec 22:09), FB-Mentor posted 29 Dec 17:13
 - 2026-12-29 | 34 | Free-Delivery Threshold, sales strategy (threshold = the order amount that unlocks free delivery, under AED 150 +AED 15 vs AED 150+ free; goal = raise average order value; cart mock-up perfume oil AED 95 + body mist AED 33 = AED 128, 'add AED 22 more for FREE delivery' real-life example + perfume shop average AED 110 → line AED 150 → average ~AED 140 example; step 1 AOV = AED 33,000 ÷ 300 orders = AED 110, normal month not Eid; step 2 line 20–30% above average, rounded: café 60→75 / perfume 110→140–150 / abaya 250→300–325; step 3 math check 40% profit, AED 15 delivery: AED 110 order keeps 44 vs AED 150 free-delivery order keeps 45, line order must leave ≥ normal order; step 4 show it everywhere early / tell them the gap / AED 15–40 top-up items; 4 mistakes line too high, hidden until checkout, no small items, never measured; 7-item checklist); workshop mention | 10 slides | 18012902879787108
 - 2026-12-29 | 34 (duplicate number) | Pinned posts: the 3 posts a new visitor should see first; posted by Fatuma 16:39, topic taught, do not repeat; next lesson is 35 | IG 18114098948304389
+- 2026-12-30 | 35 | Google Search Ads, paid ads / Google (search ad = text ad that shows when someone types what you sell; Instagram ad interrupts vs search ad answers; flow type → Sponsored ad → tap = you pay → order; 'birthday cake delivery' search phone mock-up, Friday 6 PM forgot the cake real-life example + home bakery AED 210/week, ~AED 3 per click, 70 clicks, 9 × AED 180 = AED 1,620 (illustrative); step 1 buyer vs curious keywords table cake recipe / order birthday cake Dubai, what is oud / oud perfume gift set, keratin at home video / keratin salon near me, buyer signs; step 2 match types broad / "phrase" / [exact] per Google Ads Help, verified 30 Dec, small budget start phrase + exact; step 3 negative keywords recipe/free/how to make/jobs/course/wholesale + weekly search-terms check; step 4 RSA up to 15 headlines × 30 chars and 4 descriptions × 90 chars (verified 30 Dec), bakery headlines with counts, repeat their words / one true reason / exact product page; 4 mistakes broad with no negatives / homepage / 50 keywords on AED 30 a day / clicks not orders (Lesson 10); 7-item checklist; workshop mention) | 10 | 17901991311418918
 
 ## Topic backlog (pick freely, mix platforms/skills, adjust to what's trending)
 - Meta ads: Advantage+ vs manual, creative testing, lookalike audiences, campaign structure for small budgets
 - SMS marketing basics + compliance
-- Google Ads search basics
 - Influencer / UGC collaborations
 - Landing page checklist
 - Instagram SEO / profile optimization
@@ -90,3 +90,5 @@ date | lesson | topic | slides | media_id
 - Writing product descriptions that sell: from a list of features to 3 benefit lines (website, catalogue, WhatsApp)
 - Minimum order for delivery vs free-delivery line: when to charge, when to refuse tiny orders (cafés, bakeries)
 - 'Frequently bought together': picking the add-on to suggest at checkout from your own sales sheet
+- Google Ads location settings: showing your ad only to people in your delivery area (and how to exclude the rest)
+- Search ads landing page: what the page after the click needs (same words, price, one button)

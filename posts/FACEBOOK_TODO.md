@@ -55,3 +55,27 @@ Rock N Rolls part 5: last bun out of the foil then straight into a whole bowl wi
 Be honest: would you still be eating at this point?
 #safwanistaa #foodreview #تجربة_أكل #RockNRolls #mukbang
 ```
+
+## [ ] 2026-12-30 17:11 | Safwan: The Marketing Mentor | carousel | Lesson 35
+https://raw.githubusercontent.com/safwanistaa/safwan-media-/2b2e3f91e7b77a84b5431d9e4c6ae2cddac4c70f/posts/2026-12-30-lesson-35-google-search-ads/slide01.jpg
+https://raw.githubusercontent.com/safwanistaa/safwan-media-/2b2e3f91e7b77a84b5431d9e4c6ae2cddac4c70f/posts/2026-12-30-lesson-35-google-search-ads/slide02.jpg
+https://raw.githubusercontent.com/safwanistaa/safwan-media-/2b2e3f91e7b77a84b5431d9e4c6ae2cddac4c70f/posts/2026-12-30-lesson-35-google-search-ads/slide03.jpg
+https://raw.githubusercontent.com/safwanistaa/safwan-media-/2b2e3f91e7b77a84b5431d9e4c6ae2cddac4c70f/posts/2026-12-30-lesson-35-google-search-ads/slide04.jpg
+https://raw.githubusercontent.com/safwanistaa/safwan-media-/2b2e3f91e7b77a84b5431d9e4c6ae2cddac4c70f/posts/2026-12-30-lesson-35-google-search-ads/slide05.jpg
+https://raw.githubusercontent.com/safwanistaa/safwan-media-/2b2e3f91e7b77a84b5431d9e4c6ae2cddac4c70f/posts/2026-12-30-lesson-35-google-search-ads/slide06.jpg
+https://raw.githubusercontent.com/safwanistaa/safwan-media-/2b2e3f91e7b77a84b5431d9e4c6ae2cddac4c70f/posts/2026-12-30-lesson-35-google-search-ads/slide07.jpg
+https://raw.githubusercontent.com/safwanistaa/safwan-media-/2b2e3f91e7b77a84b5431d9e4c6ae2cddac4c70f/posts/2026-12-30-lesson-35-google-search-ads/slide08.jpg
+https://raw.githubusercontent.com/safwanistaa/safwan-media-/2b2e3f91e7b77a84b5431d9e4c6ae2cddac4c70f/posts/2026-12-30-lesson-35-google-search-ads/slide09.jpg
+https://raw.githubusercontent.com/safwanistaa/safwan-media-/2b2e3f91e7b77a84b5431d9e4c6ae2cddac4c70f/posts/2026-12-30-lesson-35-google-search-ads/slide10.jpg
+
+```
+Marketing Class, Lesson 35: a Google search ad shows up when someone is already searching for what you sell. Pick buyer keywords, use phrase and exact match, block the searches that will never buy, and write the ad in their words. Save this for your first Google ad and send it to a friend with a shop.
+
+الزول بفتش عليك هسي: اختار كلمات المشتري، وما تدفع قروش في زول بفتش على وصفة.
+
+Before you pay for clicks, know who you're selling to. Join my live Arabic workshop «مدخل إلى عالم التسويق» (Introduction to the World of Marketing), Saturday 16 Jan 2027, 4:00 PM GMT (8:00 PM UAE), USD 15. Book at safwanomer.com/workshop
+
+What would your customers type into Google to find you? Write it in the comments 👇
+
+#safwanistaa #MarketingClass #GoogleAds #SmallBusinessTips #DigitalMarketing
+```
