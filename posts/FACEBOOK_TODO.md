@@ -90,3 +90,13 @@ Would you go back for round 2?
 P.S. besides food I teach marketing: live workshop «مدخل إلى عالم التسويق» Sat 16 Jan, 4 PM GMT (8 PM UAE), USD 15, safwanomer.com/workshop
 #safwanistaa #foodreview #تجربة_أكل #RockNRolls
 ```
+
+## [ ] 2026-12-30 23:07 | Safwan.Jourmey | reel | shorts/v37/v37_p2.mp4
+https://raw.githubusercontent.com/safwanistaa/Safwan-media-/main/shorts/v37/v37_p2.mp4
+
+```
+Still in the car and the KFC Cruncher hype keeps building… the Doritos bite is lowkey close fr 👀
+لسه في العربية والكلام شغال… الكرانشر ده مستنيهو من بدري ياخ
+Would you trust a sandwich with Doritos inside?
+#safwanistaa #foodreview #تجربة_أكل #KFC
+```
