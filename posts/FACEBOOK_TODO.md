@@ -79,3 +79,14 @@ What would your customers type into Google to find you? Write it in the comments
 
 #safwanistaa #MarketingClass #GoogleAds #SmallBusinessTips #DigitalMarketing
 ```
+
+## [ ] 2026-12-30 18:07 | Safwan.Jourmey | reel | shorts/v35/v35_p6.mp4
+https://raw.githubusercontent.com/safwanistaa/Safwan-media-/main/shorts/v35/v35_p6.mp4
+
+```
+Rock N Rolls finale: the bowl is almost empty and it's verdict time… I really said I'd finish it all fr 😮‍💨
+ياخ الصحن قرب يخلص… هسي نقول رأيي صاح صاح
+Would you go back for round 2?
+P.S. besides food I teach marketing: live workshop «مدخل إلى عالم التسويق» Sat 16 Jan, 4 PM GMT (8 PM UAE), USD 15, safwanomer.com/workshop
+#safwanistaa #foodreview #تجربة_أكل #RockNRolls
+```
