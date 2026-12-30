@@ -45,3 +45,13 @@ Rock N Rolls round 4: one bite in and the hands start talking… then a whole bu
 Would you tap out here or keep going?
 #safwanistaa #foodreview #تجربة_أكل #RockNRolls
 ```
+
+## [ ] 2026-12-30 13:07 | Safwan.Jourmey | reel | shorts/v35/v35_p5.mp4
+https://raw.githubusercontent.com/safwanistaa/Safwan-media-/main/shorts/v35/v35_p5.mp4
+
+```
+Rock N Rolls part 5: last bun out of the foil then straight into a whole bowl with a fork… the stamina is unreal fr 🥢
+ياخ لسه ما شبعت؟ هسي دخلنا على الصحن التاني
+Be honest: would you still be eating at this point?
+#safwanistaa #foodreview #تجربة_أكل #RockNRolls #mukbang
+```
