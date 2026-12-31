@@ -100,3 +100,13 @@ Still in the car and the KFC Cruncher hype keeps building… the Doritos bite is
 Would you trust a sandwich with Doritos inside?
 #safwanistaa #foodreview #تجربة_أكل #KFC
 ```
+
+## [ ] 2026-12-31 13:07 | Safwan.Jourmey | reel | shorts/v37/v37_p3.mp4
+https://raw.githubusercontent.com/safwanistaa/Safwan-media-/main/shorts/v37/v37_p3.mp4
+
+```
+KFC Cruncher part 3: hands out breaking down the whole Doritos theory and we're STILL in the car lowkey 😤
+ياخ الشرح ده طول… الكرانشر وين يا زول؟
+Team crunchy chicken or team Doritos?
+#safwanistaa #foodreview #تجربة_أكل #KFC
+```
