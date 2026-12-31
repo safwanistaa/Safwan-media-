@@ -110,3 +110,27 @@ KFC Cruncher part 3: hands out breaking down the whole Doritos theory and we're 
 Team crunchy chicken or team Doritos?
 #safwanistaa #foodreview #تجربة_أكل #KFC
 ```
+
+## [ ] 2026-12-31 17:11 | Safwan: The Marketing Mentor | carousel | Lesson 36
+https://raw.githubusercontent.com/safwanistaa/safwan-media-/8b5875cce5f0bcd55aa9cbbb682b0110d70ca4ad/posts/2026-12-31-lesson-36-repeat-purchase-rate/slide01.jpg
+https://raw.githubusercontent.com/safwanistaa/safwan-media-/8b5875cce5f0bcd55aa9cbbb682b0110d70ca4ad/posts/2026-12-31-lesson-36-repeat-purchase-rate/slide02.jpg
+https://raw.githubusercontent.com/safwanistaa/safwan-media-/8b5875cce5f0bcd55aa9cbbb682b0110d70ca4ad/posts/2026-12-31-lesson-36-repeat-purchase-rate/slide03.jpg
+https://raw.githubusercontent.com/safwanistaa/safwan-media-/8b5875cce5f0bcd55aa9cbbb682b0110d70ca4ad/posts/2026-12-31-lesson-36-repeat-purchase-rate/slide04.jpg
+https://raw.githubusercontent.com/safwanistaa/safwan-media-/8b5875cce5f0bcd55aa9cbbb682b0110d70ca4ad/posts/2026-12-31-lesson-36-repeat-purchase-rate/slide05.jpg
+https://raw.githubusercontent.com/safwanistaa/safwan-media-/8b5875cce5f0bcd55aa9cbbb682b0110d70ca4ad/posts/2026-12-31-lesson-36-repeat-purchase-rate/slide06.jpg
+https://raw.githubusercontent.com/safwanistaa/safwan-media-/8b5875cce5f0bcd55aa9cbbb682b0110d70ca4ad/posts/2026-12-31-lesson-36-repeat-purchase-rate/slide07.jpg
+https://raw.githubusercontent.com/safwanistaa/safwan-media-/8b5875cce5f0bcd55aa9cbbb682b0110d70ca4ad/posts/2026-12-31-lesson-36-repeat-purchase-rate/slide08.jpg
+https://raw.githubusercontent.com/safwanistaa/safwan-media-/8b5875cce5f0bcd55aa9cbbb682b0110d70ca4ad/posts/2026-12-31-lesson-36-repeat-purchase-rate/slide09.jpg
+https://raw.githubusercontent.com/safwanistaa/safwan-media-/8b5875cce5f0bcd55aa9cbbb682b0110d70ca4ad/posts/2026-12-31-lesson-36-repeat-purchase-rate/slide10.jpg
+
+```
+Marketing Class, Lesson 36: your repeat-purchase rate tells you if customers come back. Put every order in one list, use the phone number as the ID, count people (not orders), and check it over the right time window. Save this for your first check of 2027 and send it to a friend with a shop.
+
+الزبون برجع ولا لا؟ أكتب رقم التلفون مع كل طلب، وأحسب كم زول اشترى أكتر من مرة.
+
+New to marketing? Join my live Arabic workshop «مدخل إلى عالم التسويق» (Introduction to the World of Marketing), Saturday 16 Jan 2027, 4:00 PM GMT (8:00 PM UAE), USD 15. Book at safwanomer.com/workshop
+
+Which shop are you a regular at, and what keeps you going back? Tell me in the comments 👇
+
+#safwanistaa #MarketingClass #CustomerRetention #SmallBusinessTips #DigitalMarketing
+```

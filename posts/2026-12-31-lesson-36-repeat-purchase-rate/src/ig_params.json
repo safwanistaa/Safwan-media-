@@ -1,0 +1,45 @@
+{
+ "caption": "Marketing Class, Lesson 36: your repeat-purchase rate tells you if customers come back. Put every order in one list, use the phone number as the ID, count people (not orders), and check it over the right time window. Save this for your first check of 2027 and send it to a friend with a shop.\n\nالزبون برجع ولا لا؟ أكتب رقم التلفون مع كل طلب، وأحسب كم زول اشترى أكتر من مرة.\n\nNew to marketing? Join my live Arabic workshop «مدخل إلى عالم التسويق» (Introduction to the World of Marketing), Saturday 16 Jan 2027, 4:00 PM GMT (8:00 PM UAE), USD 15. Book at safwanomer.com/workshop\n\nWhich shop are you a regular at, and what keeps you going back? Tell me in the comments 👇\n\n#safwanistaa #MarketingClass #CustomerRetention #SmallBusinessTips #DigitalMarketing",
+ "items": [
+  {
+   "image_url": "https://raw.githubusercontent.com/safwanistaa/safwan-media-/8b5875cce5f0bcd55aa9cbbb682b0110d70ca4ad/posts/2026-12-31-lesson-36-repeat-purchase-rate/slide01.jpg",
+   "alt_text": "Marketing Class Lesson 36 cover on maroon: Repeat Buyers, tag Analytics, Arabic title نسبة الشراء المتكرر, hook 'Do they come back? One number tells you.', with Safwan arms crossed in a gold arch."
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/safwanistaa/safwan-media-/8b5875cce5f0bcd55aa9cbbb682b0110d70ca4ad/posts/2026-12-31-lesson-36-repeat-purchase-rate/slide02.jpg",
+   "alt_text": "What it is: repeat-purchase rate is the percent of customers who bought more than once. Formula: customers who bought 2+ times divided by all customers, times 100. One-timer vs regular cards."
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/safwanistaa/safwan-media-/8b5875cce5f0bcd55aa9cbbb682b0110d70ca4ad/posts/2026-12-31-lesson-36-repeat-purchase-rate/slide03.jpg",
+   "alt_text": "Real-life example: a phone 'Your orders' list showing the same kunafa place every Friday with Reorder buttons, versus a shop tried once and never again. Business side: an abaya store with 200 customers, 50 bought again, 25% repeat-purchase rate."
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/safwanistaa/safwan-media-/8b5875cce5f0bcd55aa9cbbb682b0110d70ca4ad/posts/2026-12-31-lesson-36-repeat-purchase-rate/slide04.jpg",
+   "alt_text": "Step 1, the list: a table of orders with masked phone numbers, names, dates and amounts; Noor and Noor A. share one phone number. Tip: use the phone number as the customer ID."
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/safwanistaa/safwan-media-/8b5875cce5f0bcd55aa9cbbb682b0110d70ca4ad/posts/2026-12-31-lesson-36-repeat-purchase-rate/slide05.jpg",
+   "alt_text": "Step 2, count people not orders: five customers with dots for orders, Noor 3 and Sara 2 marked repeat, Mona, Khalid and Huda once. 2 repeat customers out of 5 = 40%, from 8 orders. COUNTIF in Excel or Google Sheets does the counting."
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/safwanistaa/safwan-media-/8b5875cce5f0bcd55aa9cbbb682b0110d70ca4ad/posts/2026-12-31-lesson-36-repeat-purchase-rate/slide06.jpg",
+   "alt_text": "Step 3, the right time window: café customers return every week or two, look back 3 months; salon every 4 to 8 weeks, look back 6 months; perfume when the bottle ends, look back 12 months. Compare yourself with yourself."
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/safwanistaa/safwan-media-/8b5875cce5f0bcd55aa9cbbb682b0110d70ca4ad/posts/2026-12-31-lesson-36-repeat-purchase-rate/slide07.jpg",
+   "alt_text": "Step 4, act on it: if low or falling, ask 5 one-timers why and send a 'how was it?' message after every order; if healthy, thank regulars and ask for reviews or referrals. Illustrative perfume shop goes from 18% to 24% with a 'running low?' WhatsApp."
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/safwanistaa/safwan-media-/8b5875cce5f0bcd55aa9cbbb682b0110d70ca4ad/posts/2026-12-31-lesson-36-repeat-purchase-rate/slide08.jpg",
+   "alt_text": "Four mistakes: counting orders instead of people, the same customer under two names, checking a perfume shop after one week, and spending everything on new customers, each with a fix."
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/safwanistaa/safwan-media-/8b5875cce5f0bcd55aa9cbbb682b0110d70ca4ad/posts/2026-12-31-lesson-36-repeat-purchase-rate/slide09.jpg",
+   "alt_text": "Checklist to screenshot: every order in one list, phone number on every order, count orders per customer, repeat buyers divided by all customers times 100, pick the right window, ask 5 one-timers why, check again every 3 months."
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/safwanistaa/safwan-media-/8b5875cce5f0bcd55aa9cbbb682b0110d70ca4ad/posts/2026-12-31-lesson-36-repeat-purchase-rate/slide10.jpg",
+   "alt_text": "Closing slide: Learned something? Pass it on. Save, send to a friend with a shop, follow for Lesson 37. Workshop note: live workshop «مدخل إلى عالم التسويق» on Saturday 16 Jan. Question: what should Lesson 37 be?"
+  }
+ ]
+}
