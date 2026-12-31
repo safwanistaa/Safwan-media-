@@ -145,3 +145,13 @@ Does it look like the ad or nah?
 P.S. when I'm not eating I teach marketing: live workshop «مدخل إلى عالم التسويق» Sat 16 Jan, 4 PM GMT (8 PM UAE), USD 15 → safwanomer.com/workshop
 #safwanistaa #foodreview #تجربة_أكل #KFC
 ```
+
+## [ ] 2026-12-31 23:07 | Safwan.Jourmey | reel | shorts/v37/v37_p5.mp4
+https://raw.githubusercontent.com/safwanistaa/Safwan-media-/main/shorts/v37/v37_p5.mp4
+
+```
+KFC Cruncher part 5: the first real bites are in and the face is doing all the talking fr 🍔
+أخيراً أكلناهو… الطعم شنو يا زول؟ هسي بنعرف
+Would you order this or skip it?
+#safwanistaa #foodreview #تجربة_أكل #KFC #kfccruncher
+```
