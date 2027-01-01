@@ -1,0 +1,15 @@
+{
+  "hook": "سنة جديدة… ومهارة جديدة",
+  "sub": "New year, new skill. Make it marketing.",
+  "points": [
+    {"title": ["مهارة واحدة كفاية"],
+     "body": ["ما محتاج عشرة قرارات لسنة 2027.", "اختار مهارة واحدة وابدأ بيها هسي."],
+     "en": "You don't need ten resolutions. Pick one skill."},
+    {"title": ["طيب، ليه التسويق؟"],
+     "body": ["عندك مشروع، شغال، ولا لسه بتدرس؟", "كلنا دايرين الناس تفهم فكرتنا صاح."],
+     "en": "Business, job or studies: ideas need explaining."},
+    {"title": ["ابدأ من الأساس"],
+     "body": ["أول حاجة افهم زبونك، بعدها رتّب رسالتك،", "وبعد داك اعمل المحتوى."],
+     "en": "Customer first, then message, then content."}
+  ]
+}
