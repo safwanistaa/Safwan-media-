@@ -188,3 +188,14 @@ Pick one product you sell and write its line 2 (the big benefit) in the comments
 
 #safwanistaa #MarketingClass #Copywriting #SmallBusinessTips #DigitalMarketing
 ```
+
+## [ ] 2027-01-01 18:07 | Safwan.Jourmey | reel | shorts/v39/v39_p1.mp4
+https://raw.githubusercontent.com/safwanistaa/Safwan-media-/main/shorts/v39/v39_p1.mp4
+
+```
+KFC Double Down part 1: no food on screen yet, just me hyping it up from home fr 👀
+الليلة بنجرب الدبل داون من كنتاكي… سندويتش بدون عيش ياخ، تفتكروا حيطلع صاح؟
+Bun-less sandwich: genius or nah?
+P.S. tbh I teach marketing too, ورشة لايف «مدخل إلى عالم التسويق» Sat 16 Jan, 4 PM GMT (8 PM UAE), USD 15 → safwanomer.com/workshop
+#safwanistaa #foodreview #تجربة_أكل #KFC #DoubleDown
+```
