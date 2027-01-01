@@ -199,3 +199,26 @@ Bun-less sandwich: genius or nah?
 P.S. tbh I teach marketing too, ورشة لايف «مدخل إلى عالم التسويق» Sat 16 Jan, 4 PM GMT (8 PM UAE), USD 15 → safwanomer.com/workshop
 #safwanistaa #foodreview #تجربة_أكل #KFC #DoubleDown
 ```
+
+## [ ] 2027-01-01 19:43 | Safwan: The Marketing Mentor | carousel | Workshop: new year, new skill
+https://raw.githubusercontent.com/safwanistaa/Safwan-media-/586afba72a916c37b2236ca9c88305a956a5967e/posts/2027-01-01-workshop-new-year-new-skill/slide01.jpg
+https://raw.githubusercontent.com/safwanistaa/Safwan-media-/586afba72a916c37b2236ca9c88305a956a5967e/posts/2027-01-01-workshop-new-year-new-skill/slide02.jpg
+https://raw.githubusercontent.com/safwanistaa/Safwan-media-/586afba72a916c37b2236ca9c88305a956a5967e/posts/2027-01-01-workshop-new-year-new-skill/slide03.jpg
+https://raw.githubusercontent.com/safwanistaa/Safwan-media-/586afba72a916c37b2236ca9c88305a956a5967e/posts/2027-01-01-workshop-new-year-new-skill/slide04.jpg
+https://raw.githubusercontent.com/safwanistaa/Safwan-media-/586afba72a916c37b2236ca9c88305a956a5967e/posts/2027-01-01-workshop-new-year-new-skill/slide05.jpg
+
+```
+New year, new skill. Make 2027 the year you learn marketing.
+
+You don't need ten resolutions. Pick one skill.
+Run a business, have a job or still study? You need people to understand your idea.
+Start with the basics: customer first, then message, then content.
+
+سنة جديدة ومهارة جديدة… ابدأ بيها هسي وما تأجلها.
+
+Live workshop «مدخل إلى عالم التسويق» / Introduction to the World of Marketing, Sat 16 Jan 2027, 4 PM GMT (8 PM UAE), USD 15. Book: safwanomer.com/workshop
+
+What is the one skill you want to learn in 2027?
+
+#safwanistaa #MarketingWorkshop #DigitalMarketing #NewYearNewSkill #تسويق
+```
