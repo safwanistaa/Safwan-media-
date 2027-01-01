@@ -164,3 +164,27 @@ KFC Cruncher finale: last thoughts in the car then a Pepsi sip to wash it all do
 Your final rating out of 10?
 #safwanistaa #foodreview #تجربة_أكل #KFC
 ```
+
+## [ ] 2027-01-01 17:11 | Safwan: The Marketing Mentor | carousel | Lesson 37
+https://raw.githubusercontent.com/safwanistaa/safwan-media-/f9965c8648d25d6ce8b5b00e008c3ebe68d3ed40/posts/2027-01-01-lesson-37-product-descriptions/slide01.jpg
+https://raw.githubusercontent.com/safwanistaa/safwan-media-/f9965c8648d25d6ce8b5b00e008c3ebe68d3ed40/posts/2027-01-01-lesson-37-product-descriptions/slide02.jpg
+https://raw.githubusercontent.com/safwanistaa/safwan-media-/f9965c8648d25d6ce8b5b00e008c3ebe68d3ed40/posts/2027-01-01-lesson-37-product-descriptions/slide03.jpg
+https://raw.githubusercontent.com/safwanistaa/safwan-media-/f9965c8648d25d6ce8b5b00e008c3ebe68d3ed40/posts/2027-01-01-lesson-37-product-descriptions/slide04.jpg
+https://raw.githubusercontent.com/safwanistaa/safwan-media-/f9965c8648d25d6ce8b5b00e008c3ebe68d3ed40/posts/2027-01-01-lesson-37-product-descriptions/slide05.jpg
+https://raw.githubusercontent.com/safwanistaa/safwan-media-/f9965c8648d25d6ce8b5b00e008c3ebe68d3ed40/posts/2027-01-01-lesson-37-product-descriptions/slide06.jpg
+https://raw.githubusercontent.com/safwanistaa/safwan-media-/f9965c8648d25d6ce8b5b00e008c3ebe68d3ed40/posts/2027-01-01-lesson-37-product-descriptions/slide07.jpg
+https://raw.githubusercontent.com/safwanistaa/safwan-media-/f9965c8648d25d6ce8b5b00e008c3ebe68d3ed40/posts/2027-01-01-lesson-37-product-descriptions/slide08.jpg
+https://raw.githubusercontent.com/safwanistaa/safwan-media-/f9965c8648d25d6ce8b5b00e008c3ebe68d3ed40/posts/2027-01-01-lesson-37-product-descriptions/slide09.jpg
+https://raw.githubusercontent.com/safwanistaa/safwan-media-/f9965c8648d25d6ce8b5b00e008c3ebe68d3ed40/posts/2027-01-01-lesson-37-product-descriptions/slide10.jpg
+
+```
+Marketing Class, Lesson 37: people don't buy features, they buy the better day they get. List the facts, ask "So what?" after each one, then write 3 short lines: who + when, the big benefit, the proof. Save this for your next product and send it to a friend with a shop.
+
+ما تعدد المواصفات، قول الفايدة. بعد كل ميزة اسأل: وبعدين؟ الزبون بستفيد شنو؟
+
+New to marketing? Join my live Arabic workshop «مدخل إلى عالم التسويق» (Introduction to the World of Marketing), Saturday 16 Jan 2027, 4:00 PM GMT (8:00 PM UAE), USD 15. Book at safwanomer.com/workshop
+
+Pick one product you sell and write its line 2 (the big benefit) in the comments. I'll tell you if it passes the "So what?" test 👇
+
+#safwanistaa #MarketingClass #Copywriting #SmallBusinessTips #DigitalMarketing
+```
