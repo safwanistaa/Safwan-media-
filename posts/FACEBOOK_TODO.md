@@ -155,3 +155,12 @@ KFC Cruncher part 5: the first real bites are in and the face is doing all the t
 Would you order this or skip it?
 #safwanistaa #foodreview #تجربة_أكل #KFC #kfccruncher
 ```
+
+## [ ] 2027-01-01 13:07 | Safwan.Jourmey | reel | shorts/v37/v37_p6.mp4
+https://raw.githubusercontent.com/safwanistaa/Safwan-media-/main/shorts/v37/v37_p6.mp4
+```
+KFC Cruncher finale: last thoughts in the car then a Pepsi sip to wash it all down… the final word fr 🥤
+آخر كلام عن الكرانشر… يستاهل ولا ما يستاهل؟ هسي بتعرفوا
+Your final rating out of 10?
+#safwanistaa #foodreview #تجربة_أكل #KFC
+```
