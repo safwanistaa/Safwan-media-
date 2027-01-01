@@ -222,3 +222,12 @@ What is the one skill you want to learn in 2027?
 
 #safwanistaa #MarketingWorkshop #DigitalMarketing #NewYearNewSkill #تسويق
 ```
+
+## [ ] 2027-01-01 23:07 | Safwan.Jourmey | reel | shorts/v39/v39_p2.mp4
+https://raw.githubusercontent.com/safwanistaa/Safwan-media-/main/shorts/v39/v39_p2.mp4
+```
+KFC Double Down part 2: the delivery guy pulled up with the bag and the receipt makes it official fr 🛵
+الأكل وصل هسي… ياخ الصبر ده خلص
+Delivery or pickup: which one are you?
+#safwanistaa #foodreview #KFC #تجربة_أكل
+```
