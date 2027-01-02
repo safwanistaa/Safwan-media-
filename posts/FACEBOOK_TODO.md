@@ -240,3 +240,26 @@ KFC Double Down part 3: tearing into the box… it says 100% whole muscle chicke
 How do you open yours: neat or straight rip?
 #safwanistaa #foodreview #تجربة_أكل #KFC #DoubleDown
 ```
+
+## [ ] 2027-01-02 13:48 | Safwan: The Marketing Mentor | carousel | Lesson 38
+https://raw.githubusercontent.com/safwanistaa/Safwan-media-/569e671626ad2b1fdea19ef04abb846157fdaf28/posts/2027-01-02-lesson-38-highlights-menu/slide01.jpg
+https://raw.githubusercontent.com/safwanistaa/Safwan-media-/569e671626ad2b1fdea19ef04abb846157fdaf28/posts/2027-01-02-lesson-38-highlights-menu/slide02.jpg
+https://raw.githubusercontent.com/safwanistaa/Safwan-media-/569e671626ad2b1fdea19ef04abb846157fdaf28/posts/2027-01-02-lesson-38-highlights-menu/slide03.jpg
+https://raw.githubusercontent.com/safwanistaa/Safwan-media-/569e671626ad2b1fdea19ef04abb846157fdaf28/posts/2027-01-02-lesson-38-highlights-menu/slide04.jpg
+https://raw.githubusercontent.com/safwanistaa/Safwan-media-/569e671626ad2b1fdea19ef04abb846157fdaf28/posts/2027-01-02-lesson-38-highlights-menu/slide05.jpg
+https://raw.githubusercontent.com/safwanistaa/Safwan-media-/569e671626ad2b1fdea19ef04abb846157fdaf28/posts/2027-01-02-lesson-38-highlights-menu/slide06.jpg
+https://raw.githubusercontent.com/safwanistaa/Safwan-media-/569e671626ad2b1fdea19ef04abb846157fdaf28/posts/2027-01-02-lesson-38-highlights-menu/slide07.jpg
+https://raw.githubusercontent.com/safwanistaa/Safwan-media-/569e671626ad2b1fdea19ef04abb846157fdaf28/posts/2027-01-02-lesson-38-highlights-menu/slide08.jpg
+https://raw.githubusercontent.com/safwanistaa/Safwan-media-/569e671626ad2b1fdea19ef04abb846157fdaf28/posts/2027-01-02-lesson-38-highlights-menu/slide09.jpg
+https://raw.githubusercontent.com/safwanistaa/Safwan-media-/569e671626ad2b1fdea19ef04abb846157fdaf28/posts/2027-01-02-lesson-38-highlights-menu/slide10.jpg
+```
+Marketing Class, Lesson 38: your Instagram Highlights are your shop window. Set up 5 circles in buyer order (Start here, Prices, Reviews, How to order, FAQ), give them plain names and matching covers, and keep them fresh. Save this for your next profile clean-up and send it to a friend with a shop.
+
+خلّي بروفايلك زي المنيو: الأسعار، الريفيوز، وكيف تطلب، كلها في الهايلايتس.
+
+Want people to find and buy from you? Join my live Arabic workshop «مدخل إلى عالم التسويق» (Introduction to the World of Marketing), Saturday 16 Jan 2027, 4:00 PM GMT (8:00 PM UAE), USD 15. Book at safwanomer.com/workshop
+
+Which circle is missing from your profile right now: Prices, Reviews or How to order? Tell me below 👇
+
+#safwanistaa #MarketingClass #InstagramTips #SmallBusinessTips #DigitalMarketing
+```
