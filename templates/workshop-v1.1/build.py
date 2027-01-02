@@ -8,7 +8,9 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 PAPER, INK, VERM, MUTE, MUTE_D = '#F2ECE1', '#16130F', '#E0482D', '#857A6C', '#A79C8D'
-AR, FR, URL = "'IBM Plex Sans Arabic'", "'Fraunces'", 'safwanomer.com/workshop'
+AR, FR = "'IBM Plex Sans Arabic'", "'Fraunces'"
+# TEMPORARY booking rule (Safwan, 2 Jan 2027): site checkout broken, so no safwanomer.com URL on slides; book via link in bio.
+FOOT, STUB = 'Book: link in bio', 'Link in bio · الرابط في البايو'
 W, H, M = 1080, 1350, 90
 NUM = "font-weight:900;font-variation-settings:'opsz' 144,'wght' 900,'SOFT' 100,'WONK' 0"
 
@@ -38,20 +40,20 @@ def ticket(x, y, w):
     g = [f'<path fill="{INK}" d="M{x+r},{y} H{x+w-r} A{r},{r} 0 0 1 {x+w},{y+r} V{py-26} A26,26 0 0 0 {x+w},{py+26} '
          f'V{y+h-r} A{r},{r} 0 0 1 {x+w-r},{y+h} H{x+r} A{r},{r} 0 0 1 {x},{y+h-r} V{py+26} A26,26 0 0 0 {x},{py-26} '
          f'V{y+r} A{r},{r} 0 0 1 {x+r},{y} Z"/>']
-    d = x + w - 40; t = d - 268; f = t - 384
+    d = x + w - 40; t = d - 268; f = t - 370
     ly, vy, sy = y + 86, y + 140, y + 182
-    g += [rect(d-254, y+60, 2, 128, '#3A342C'), rect(d-638, y+60, 2, 128, '#3A342C'),
+    g += [rect(d-254, y+60, 2, 128, '#3A342C'), rect(d-620, y+60, 2, 128, '#3A342C'),
           ar(d, ly, 'التاريخ', 24, 400, MUTE_D), ar(d, vy, 'السبت 16 يناير', 36, 700, PAPER),
           en(d, sy, 'Sat 16 Jan 2027', 24, 500, MUTE_D, 'end'),
           ar(t, ly, 'الوقت', 24, 400, MUTE_D), time_ar(t, vy, 36, 26),
           en(t, sy, 'UAE · 4:00 PM GMT', 24, 500, MUTE_D, 'end'),
           ar(f, ly, 'الرسوم', 24, 400, MUTE_D), ar(f, vy, '15 دولارًا', 36, 700, PAPER),
-          en(f, sy, 'USD 15', 24, 500, MUTE_D, 'end'),
+          en(f, sy, 'USD 15 · AED 55', 24, 500, MUTE_D, 'end'),
           f'<line x1="{x+46}" y1="{py}" x2="{x+w-46}" y2="{py}" stroke="#6E655A" stroke-width="3" '
           f'stroke-dasharray="2 13" stroke-linecap="round"/>']
     s, bx = py + 66, x + w - 244
-    g += [en(x+44, s+12, URL, 40, 600, PAPER), rect(bx, s-31, 200, 62, VERM, 31),
-          ar(bx+100, s+11, 'سجّل الآن', 30, 700, PAPER, 'middle')]
+    g += [en(x+44, s+12, STUB, 40, 600, PAPER), rect(bx, s-31, 200, 62, VERM, 31),
+          ar(bx+100, s+11, 'احجز الآن', 30, 700, PAPER, 'middle')]
     return ''.join(g)
 
 
@@ -60,7 +62,7 @@ def frame(n, body):
             + en(M+30, 125, 'LIVE WORKSHOP', 26, 600, extra='letter-spacing="5"')
             + ar(W-M, 125, 'ورشة عمل مباشرة', 34, 500) + rect(M, 156, W-2*M, 3, INK)
             + en(W-M, 202, f'0{n} / 05', 24, 600, MUTE, 'end', extra='letter-spacing="3"'))
-    foot = (rect(M, H-130, W-2*M, 2, INK) + en(M, H-82, URL, 28, 600)
+    foot = (rect(M, H-130, W-2*M, 2, INK) + en(M, H-82, FOOT, 28, 600)
             + ar(W-M, H-82, 'مدخل إلى عالم التسويق', 26, 400, MUTE))
     return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">'
             + rect(0, 0, W, H, PAPER) + head + ''.join(body) + foot + '</svg>')
@@ -77,8 +79,8 @@ def build(c):
         ar(R-36, 1012, 'السبت 16 يناير', 34, 700, PAPER), en(R-36, 1060, 'Sat 16 Jan 2027', 24, 500, MUTE_D, 'end'),
         rect(R-286, 978, 2, 94, '#3A342C'), time_ar(R-312, 1012, 34, 24),
         en(R-312, 1060, 'UAE · 4:00 PM GMT', 24, 500, MUTE_D, 'end'),
-        rect(M+190, 978, 2, 94, '#3A342C'), ar(M+166, 1012, '15 دولارًا', 34, 700, PAPER),
-        en(M+166, 1060, 'USD 15', 24, 500, MUTE_D, 'end')])]
+        rect(M+245, 978, 2, 94, '#3A342C'), ar(M+222, 1012, '15 دولارًا', 34, 700, PAPER),
+        en(M+222, 1060, 'USD 15 · AED 55', 24, 500, MUTE_D, 'end')])]
     for i, p in enumerate(c['points'], 1):
         b = [f'<text x="{M-14}" y="560" font-family="{FR}" font-size="330" fill="{VERM}" style="{NUM}" '
              f'letter-spacing="-14">0{i}</text>']

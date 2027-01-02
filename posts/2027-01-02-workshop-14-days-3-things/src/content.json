@@ -1,0 +1,15 @@
+{
+  "hook": "باقي 14 يوم… و3 حاجات بتطلع بيها",
+  "sub": "14 days to go. 3 things you'll leave with.",
+  "points": [
+    {"title": ["تفهم زبونك"],
+     "body": ["منو هو، شنو البهمّه، وليه يشتري منك.", "دي أول خطوة قبل أي بوست."],
+     "en": "Understand your customer before you post."},
+    {"title": ["تبني رسالتك"],
+     "body": ["كلام بسيط وواضح عن شغلك،", "زبونك يفهمه من أول مرة."],
+     "en": "Build one clear message people get quickly."},
+    {"title": ["تحوّل المحتوى", "لاهتمام ومبيعات"],
+     "body": ["كل بوست يكون عنده هدف،", "ما تنشر وخلاص."],
+     "en": "Turn content into interest and sales."}
+  ]
+}
