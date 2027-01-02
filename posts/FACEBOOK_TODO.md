@@ -231,3 +231,12 @@ KFC Double Down part 2: the delivery guy pulled up with the bag and the receipt 
 Delivery or pickup: which one are you?
 #safwanistaa #foodreview #KFC #تجربة_أكل
 ```
+
+## [ ] 2027-01-02 11:12 | Safwan.Jourmey | reel | shorts/v39/v39_p3.mp4
+https://raw.githubusercontent.com/safwanistaa/Safwan-media-/main/shorts/v39/v39_p3.mp4
+```
+KFC Double Down part 3: tearing into the box… it says 100% whole muscle chicken, let's see 🍗
+ياخ العلبة دي قفلوها بي قوة… هسي بنشوف الجوة شنو
+How do you open yours: neat or straight rip?
+#safwanistaa #foodreview #تجربة_أكل #KFC #DoubleDown
+```
