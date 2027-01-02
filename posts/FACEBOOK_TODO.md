@@ -285,3 +285,13 @@ Which one do you need most right now: 1, 2 or 3?
 
 #safwanistaa #MarketingWorkshop #LearnMarketing #SmallBusinessTips #تسويق
 ```
+
+## [ ] 2027-01-02 21:12 | Safwan.Jourmey | reel | shorts/v39/v39_p4.mp4
+https://raw.githubusercontent.com/safwanistaa/Safwan-media-/main/shorts/v39/v39_p4.mp4
+```
+KFC Double Down part 4: two crispy fillets, melted cheese and that slice in the middle… first bite 🍗
+ياخ ده سندويتش ولا وجبة كاملة؟ الجبنة دي سايحة شديد
+Could you handle chicken as the bun?
+P.S. I also teach marketing: live workshop «مدخل إلى عالم التسويق» Sat 16 Jan, 4 PM GMT (8 PM UAE), USD 15 → https://pay.ziina.com/safwan.omer/lS7LOetRB يلا تعالوا
+#safwanistaa #foodreview #تجربة_أكل #KFC #DoubleDown
+```
