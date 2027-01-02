@@ -263,3 +263,25 @@ Which circle is missing from your profile right now: Prices, Reviews or How to o
 
 #safwanistaa #MarketingClass #InstagramTips #SmallBusinessTips #DigitalMarketing
 ```
+
+## [ ] 2027-01-02 18:36 | Safwan: The Marketing Mentor | carousel | Workshop: 14 days to go + 3 things you'll leave with
+https://raw.githubusercontent.com/safwanistaa/Safwan-media-/d342a6cc241e1449ed70a654d51706bbe0311c15/posts/2027-01-02-workshop-14-days-3-things/slide01.jpg
+https://raw.githubusercontent.com/safwanistaa/Safwan-media-/d342a6cc241e1449ed70a654d51706bbe0311c15/posts/2027-01-02-workshop-14-days-3-things/slide02.jpg
+https://raw.githubusercontent.com/safwanistaa/Safwan-media-/d342a6cc241e1449ed70a654d51706bbe0311c15/posts/2027-01-02-workshop-14-days-3-things/slide03.jpg
+https://raw.githubusercontent.com/safwanistaa/Safwan-media-/d342a6cc241e1449ed70a654d51706bbe0311c15/posts/2027-01-02-workshop-14-days-3-things/slide04.jpg
+https://raw.githubusercontent.com/safwanistaa/Safwan-media-/d342a6cc241e1449ed70a654d51706bbe0311c15/posts/2027-01-02-workshop-14-days-3-things/slide05.jpg
+```
+14 days to go. Here are 3 things you'll leave the workshop with.
+
+1. Understand your customer: who they are and what they care about.
+2. Build your message: simple, clear words about what you do.
+3. Turn content into interest and sales: every post has a job.
+
+باقي 14 يوم بس… احجز مكانك هسي وتعال نبدأ من الأساس.
+
+Live workshop «مدخل إلى عالم التسويق» / Introduction to the World of Marketing, Sat 16 Jan 2027, 4 PM GMT (8 PM UAE), USD 15 (AED 55). Book: https://pay.ziina.com/safwan.omer/lS7LOetRB
+
+Which one do you need most right now: 1, 2 or 3?
+
+#safwanistaa #MarketingWorkshop #LearnMarketing #SmallBusinessTips #تسويق
+```
