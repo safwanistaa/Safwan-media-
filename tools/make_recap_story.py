@@ -101,7 +101,7 @@ if workshop:
     is_today = workshop == dt.date(2027, 1, 16)
     when_en = "TODAY · 8 PM UAE" if is_today else "Sat 16 Jan · 8 PM UAE"
     when_ar = "اليوم" if is_today else "السبت 16 يناير"
-    banner = (f'<div class="ws"><div class="ws-en"><b>LIVE WORKSHOP</b> · {when_en} · USD 15 · safwanomer.com/workshop</div>'
+    banner = (f'<div class="ws"><div class="ws-en"><b>LIVE WORKSHOP</b> · {when_en} · USD 15 · link in bio</div>'
               f'<div class="ws-ar" lang="ar" dir="rtl">ورشة مدخل إلى عالم التسويق · {when_ar}</div></div>')
     wrap_bottom = 440
 
